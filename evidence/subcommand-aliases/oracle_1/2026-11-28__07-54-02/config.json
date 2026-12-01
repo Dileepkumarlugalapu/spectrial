@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "evidence/subcommand-aliases/oracle_1",
+    "tasks": [
+        {
+            "path": "tasks_portfolio/subcommand-aliases"
+        }
+    ]
+}

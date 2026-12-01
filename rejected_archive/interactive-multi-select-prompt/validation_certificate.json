@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "task_id": "interactive-multi-select-prompt",
+  "repo": "pallets/click",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "harbor_version": "0.25.0",
+  "status": "REJECTED",
+  "rejection_reasons": [
+    "nop check failed: reward=0.6, exc=0"
+  ],
+  "nop_check": {
+    "agent": "nop",
+    "reward": 0.6,
+    "exceptions": 0,
+    "runtime_sec": 22.26,
+    "result_path": "work/harbor_runs/interactive-multi-select-prompt/nop/2026-11-27__21-26-35/result.json"
+  },
+  "oracle_runs": [
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 24.15,
+      "result_path": "work/harbor_runs/interactive-multi-select-prompt/oracle_1/2026-11-27__21-26-58/result.json"
+    },
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 22.09,
+      "result_path": "work/harbor_runs/interactive-multi-select-prompt/oracle_2/2026-11-27__21-27-22/result.json"
+    }
+  ],
+  "blind_convergence_reward": 0.6,
+  "blind_convergence_note": "Blind Convergence Evidence, not mathematical proof of unambiguity.",
+  "leakage_report": {
+    "passed": true,
+    "violations": []
+  },
+  "mutation_report": {
+    "total_mutants": 8,
+    "killed_mutants": 0,
+    "surviving_mutants": 8,
+    "kill_rate": 0.0,
+    "items": [
+      {
+        "file": "src/click/termui.py",
+        "line": 294,
+        "kind": "BoolConst",
+        "description": "Flipped True -> False",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 296,
+        "kind": "BoolConst",
+        "description": "Flipped False -> True",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 335,
+        "kind": "BoolConst",
+        "description": "Flipped True -> False",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 333,
+        "kind": "BoolConst",
+        "description": "Flipped False -> True",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 364,
+        "kind": "CompareOp",
+        "description": "Flipped Eq -> NotEq",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 325,
+        "kind": "CompareOp",
+        "description": "Flipped Eq -> NotEq",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 354,
+        "kind": "CompareOp",
+        "description": "Flipped In -> NotIn",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/termui.py",
+        "line": 358,
+        "kind": "CompareOp",
+        "description": "Flipped Eq -> NotEq",
+        "killed": false,
+        "error": null
+      }
+    ]
+  },
+  "fail_to_pass_count": 5,
+  "pass_to_pass_count": 1
+}

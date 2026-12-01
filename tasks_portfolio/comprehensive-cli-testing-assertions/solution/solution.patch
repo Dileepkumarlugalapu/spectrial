@@ -1,0 +1,65 @@
+diff --git a/src/click/testing.py b/src/click/testing.py
+index 58696e9..7f934dd 100644
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -309,6 +309,60 @@ class Result:
+             "\r\n", "\n"
+         )
+ 
++    def assert_success(self) -> None:
++        if self.exit_code != 0:
++            raise AssertionError(
++                f"Command failed with exit code {self.exit_code}.\nOutput:\n{self.output}"
++            )
++
++    def assert_exit_code(self, code: int) -> None:
++        if self.exit_code != code:
++            raise AssertionError(
++                f"Expected exit code {code}, but got {self.exit_code}.\nOutput:\n{self.output}"
++            )
++
++    def assert_output_contains(self, expected: str) -> None:
++        if expected not in self.output:
++            raise AssertionError(
++                f"Expected output to contain {expected!r}, but got:\n{self.output}"
++            )
++
++    def assert_output_equals(self, expected: str) -> None:
++        if self.output != expected:
++            raise AssertionError(
++                f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
++            )
++
++    def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
++        import re
++
++        if isinstance(pattern, str):
++            compiled = re.compile(pattern)
++        else:
++            compiled = pattern
++
++        if not compiled.search(self.output):
++            raise AssertionError(
++                f"Expected output to match pattern {pattern!r}, but got:\n{self.output}"
++            )
++
++    def assert_json_output(self, expected: t.Any = None) -> t.Any:
++        import json
++
++        try:
++            data = json.loads(self.output)
++        except (json.JSONDecodeError, TypeError, ValueError) as e:
++            raise AssertionError(
++                f"Failed to parse output as JSON: {e}\nOutput was:\n{self.output}"
++            ) from e
++
++        if expected is not None and data != expected:
++            raise AssertionError(
++                f"Expected JSON output:\n{expected!r}\n\nActual JSON output:\n{data!r}"
++            )
++
++        return data
++
+     def __repr__(self) -> str:
+         exc_str = repr(self.exception) if self.exception else "okay"
+         return f"<{type(self).__name__} {exc_str}>"

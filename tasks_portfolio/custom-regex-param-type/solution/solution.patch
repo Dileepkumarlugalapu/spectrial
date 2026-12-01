@@ -1,0 +1,83 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..369c9e4 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -63,6 +63,7 @@ from .types import INT as INT
+ from .types import IntRange as IntRange
+ from .types import ParamType as ParamType
+ from .types import Path as Path
++from .types import RegEx as RegEx
+ from .types import STRING as STRING
+ from .types import Tuple as Tuple
+ from .types import UNPROCESSED as UNPROCESSED
+diff --git a/src/click/types.py b/src/click/types.py
+index b6e98a9..536a8a1 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -12,6 +12,7 @@ from datetime import datetime
+ from gettext import gettext as _
+ from gettext import ngettext
+ 
++import re
+ from ._compat import _get_argv_encoding
+ from ._compat import open_stream
+ from .exceptions import BadParameter
+@@ -907,6 +908,58 @@ class UUIDParameterType(ParamType[uuid.UUID]):
+         return "UUID"
+ 
+ 
++class RegEx(ParamType[t.Any]):
++    """The RegEx type validates and processes string inputs against a regular expression."""
++
++    name = "regex"
++
++    def __init__(
++        self,
++        match_pattern: str | re.Pattern[str],
++        flags: int = 0,
++        group: int | str | tuple[int | str, ...] | None = None,
++    ) -> None:
++        if isinstance(match_pattern, re.Pattern):
++            if flags != 0:
++                raise ValueError("Cannot pass flags when match_pattern is already a compiled pattern.")
++            self.pattern = match_pattern
++        else:
++            self.pattern = re.compile(match_pattern, flags)
++        self.group = group
++
++    def convert(
++        self, value: t.Any, param: Parameter | None, ctx: Context | None
++    ) -> t.Any:
++        if not isinstance(value, str):
++            value = str(value)
++
++        match = self.pattern.search(value)
++        if match is None:
++            self.fail(
++                _("{value!r} does not match the regular expression {pattern!r}.").format(
++                    value=value, pattern=self.pattern.pattern
++                ),
++                param,
++                ctx,
++            )
++
++        try:
++            if self.group is None:
++                return match.group(0)
++            elif isinstance(self.group, tuple):
++                return match.group(*self.group)
++            else:
++                return match.group(self.group)
++        except (IndexError, KeyError) as e:
++            self.fail(
++                _("Invalid group specification {group!r} for regular expression: {error}").format(
++                    group=self.group, error=e
++                ),
++                param,
++                ctx,
++            )
++
++
+ class FileInfoDict(ParamTypeInfoDict):
+     mode: str
+     encoding: str | None

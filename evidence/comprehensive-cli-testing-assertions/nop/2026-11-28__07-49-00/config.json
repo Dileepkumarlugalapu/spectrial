@@ -1,0 +1,13 @@
+{
+    "jobs_dir": "evidence/comprehensive-cli-testing-assertions/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/comprehensive-cli-testing-assertions"
+        }
+    ]
+}

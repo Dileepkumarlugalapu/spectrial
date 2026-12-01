@@ -1,0 +1,133 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..18d17a2 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -49,6 +49,7 @@ from .termui import getchar as getchar
+ from .termui import launch as launch
+ from .termui import pause as pause
+ from .termui import progressbar as progressbar
++from .termui import checkbox
+ from .termui import prompt as prompt
+ from .termui import secho as secho
+ from .termui import style as style
+diff --git a/src/click/termui.py b/src/click/termui.py
+index 8fe0085..880e7a9 100644
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -286,6 +286,116 @@ def prompt(
+         echo(_("Error: The two entered values do not match."), err=err)
+ 
+ 
++def checkbox(
++    text: str,
++    choices: list[str] | list[tuple[str, t.Any]],
++    default: list[t.Any] | None = None,
++    value_proc: t.Callable[[str], t.Any] | None = None,
++    show_default: bool = True,
++    prompt_suffix: str = ": ",
++    required: bool = False,
++) -> list[t.Any]:
++    """Interactive checkbox multi-select prompt.
++
++    :param text: the prompt title or question.
++    :param choices: a list of choices or tuples of (label, value).
++    :param default: pre-selected values.
++    :param value_proc: optional processor function applied to values.
++    :param show_default: whether to display default selections.
++    :param prompt_suffix: suffix appended after the prompt text.
++    :param required: if True, prevent confirmation if zero items are selected.
++    """
++    if not isatty(sys.stdin) or not isatty(sys.stdout):
++        raise UsageError(_("Interactive prompts are not supported in non-interactive environments."))
++
++    processed_choices: list[tuple[str, t.Any]] = []
++    for item in choices:
++        if isinstance(item, tuple):
++            label, val = item
++        else:
++            label, val = str(item), item
++        if value_proc is not None:
++            val = value_proc(val)
++        processed_choices.append((label, val))
++
++    selected_indices: set[int] = set()
++    if default is not None:
++        for def_val in default:
++            for idx, (_, val) in enumerate(processed_choices):
++                if val == def_val:
++                    selected_indices.add(idx)
++                    break
++
++    current_index = 0
++    error_msg = ""
++
++    # Hide cursor during interactive mode
++    echo("\033[?25l", nl=False)
++    try:
++        while True:
++            # Clear previous render (go up len + error + header lines)
++            num_lines = len(processed_choices) + 1 + (1 if error_msg else 0)
++            # Move cursor up and clear lines
++            for _ in range(num_lines):
++                echo("\033[1A\033[2K", nl=False)
++
++            # Render prompt text & default preview
++            default_str = ""
++            if show_default and default is not None:
++                default_labels = [processed_choices[i][0] for i in selected_indices]
++                default_str = f" [{', '.join(default_labels)}]"
++            echo(f"{text}{default_str}{prompt_suffix}")
++
++            if error_msg:
++                echo(style(f"Error: {error_msg}", fg="red"))
++                error_msg = ""
++
++            for idx, (label, _) in enumerate(processed_choices):
++                is_checked = idx in selected_indices
++                checkbox_str = "[x]" if is_checked else "[ ]"
++                pointer = ">" if idx == current_index else " "
++                line = f" {pointer} {checkbox_str} {label}"
++                if idx == current_index:
++                    echo(style(line, bold=True))
++                else:
++                    echo(line)
++
++            ch = getchar(echo=False)
++            if ch == "\x03":
++                raise Abort()
++            elif ch == "\x04":
++                raise EOFError()
++            elif ch == "\x1b":
++                # Handle escape sequences (arrow keys)
++                seq = getchar(echo=False)
++                if seq == "[":
++                    arrow = getchar(echo=False)
++                    if arrow == "A":  # Up
++                        current_index = (current_index - 1) % len(processed_choices)
++                    elif arrow == "B":  # Down
++                        current_index = (current_index + 1) % len(processed_choices)
++            elif ch in ("k", "K"):
++                current_index = (current_index - 1) % len(processed_choices)
++            elif ch in ("j", "J"):
++                current_index = (current_index + 1) % len(processed_choices)
++            elif ch == " ":
++                if current_index in selected_indices:
++                    selected_indices.remove(current_index)
++                else:
++                    selected_indices.add(current_index)
++            elif ch in ("\r", "\n"):
++                if required and not selected_indices:
++                    error_msg = "You must select at least one item."
++                    continue
++                break
++    except (KeyboardInterrupt, EOFError):
++        raise Abort() from None
++    finally:
++        echo("\033[?25h", nl=False)
++
++    return [processed_choices[i][1] for i in sorted(selected_indices)]
++
++
+ def confirm(
+     text: str,
+     default: bool | None = False,

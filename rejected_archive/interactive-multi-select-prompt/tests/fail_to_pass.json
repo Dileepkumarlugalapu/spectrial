@@ -1,0 +1,7 @@
+[
+  "tests/test_feature_interactive_multi_select_prompt.py::test_checkbox_basic_interactive",
+  "tests/test_feature_interactive_multi_select_prompt.py::test_checkbox_non_interactive_fallback",
+  "tests/test_feature_interactive_multi_select_prompt.py::test_checkbox_required_validation",
+  "tests/test_feature_interactive_multi_select_prompt.py::test_checkbox_choices_tuples",
+  "tests/test_feature_interactive_multi_select_prompt.py::test_checkbox_defaults_and_options"
+]

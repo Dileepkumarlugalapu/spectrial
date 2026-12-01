@@ -1,0 +1,9 @@
+{
+    "job_name": "2026-11-28__07-51-41",
+    "jobs_dir": "evidence/custom-regex-param-type/oracle_1",
+    "tasks": [
+        {
+            "path": "tasks_portfolio/custom-regex-param-type"
+        }
+    ]
+}

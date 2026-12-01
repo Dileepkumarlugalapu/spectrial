@@ -1,0 +1,215 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+....................................sssssssssssssssssssss............... [ 64%]
+...ss................................................................... [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+.......s................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 99%]
+...........                                                              [100%]
+2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 3.36s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________________ test_write_grid_basic_happy_path _______________________
+
+    def test_write_grid_basic_happy_path():
+        """Test basic grid rendering with a header and data rows."""
+        @click.command()
+        def cli():
+            formatter = click.HelpFormatter()
+            rows = [
+                ("Command", "Description"),
+                ("foo", "Do the foo thing"),
+                ("bar", "Do the bar thing"),
+            ]
+            formatter.write_grid(rows)
+            click.echo(formatter.getvalue())
+    
+        runner = CliRunner()
+        result = runner.invoke(cli)
+>       assert result.exit_code == 0
+E       assert 1 == 0
+E        +  where 1 = <Result AttributeError("'HelpFormatter' object has no attribute 'write_grid'")>.exit_code
+
+tests/test_feature_help_formatter_grid_table_layout.py:21: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_basic_happy_path
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________________________ test_write_grid_empty_input __________________________
+
+    def test_write_grid_empty_input():
+        """Passing empty rows should produce no output and raise no exception."""
+        @click.command()
+        def cli():
+            formatter = click.HelpFormatter()
+            formatter.write_grid([])
+            click.echo(f"START:{formatter.getvalue()}:END")
+    
+        runner = CliRunner()
+        result = runner.invoke(cli)
+>       assert result.exit_code == 0
+E       assert 1 == 0
+E        +  where 1 = <Result AttributeError("'HelpFormatter' object has no attribute 'write_grid'")>.exit_code
+
+tests/test_feature_help_formatter_grid_table_layout.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_empty_input
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_write_grid_unequal_row_lengths ______________________
+
+    def test_write_grid_unequal_row_lengths():
+        """Rows with varying number of columns should handle missing cells gracefully."""
+        @click.command()
+        def cli():
+            formatter = click.HelpFormatter()
+            rows = [
+                ("Col1", "Col2", "Col3"),
+                ("A",),
+                ("B", "C"),
+            ]
+            formatter.write_grid(rows)
+            click.echo(formatter.getvalue())
+    
+        runner = CliRunner()
+        result = runner.invoke(cli)
+>       assert result.exit_code == 0
+E       assert 1 == 0
+E        +  where 1 = <Result AttributeError("'HelpFormatter' object has no attribute 'write_grid'")>.exit_code
+
+tests/test_feature_help_formatter_grid_table_layout.py:59: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_unequal_row_lengths
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________ test_write_grid_invalid_parameters ______________________
+
+    def test_write_grid_invalid_parameters():
+        """Non-positive values for spacing or width constraints should raise ValueError."""
+        @click.command()
+        def cli():
+            formatter = click.HelpFormatter()
+            rows = [("a", "b")]
+            # col_spacing must be positive
+            formatter.write_grid(rows, col_spacing=0)
+    
+        runner = CliRunner()
+        result = runner.invoke(cli)
+        # The command should fail or raise ValueError inside
+        assert result.exit_code != 0
+>       assert isinstance(result.exception, ValueError)
+E       assert False
+E        +  where False = isinstance(AttributeError("'HelpFormatter' object has no attribute 'write_grid'"), ValueError)
+E        +    where AttributeError("'HelpFormatter' object has no attribute 'write_grid'") = <Result AttributeError("'HelpFormatter' object has no attribute 'write_grid'")>.exception
+
+tests/test_feature_help_formatter_grid_table_layout.py:81: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_invalid_parameters
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_write_grid_respects_indentation _____________________
+
+    def test_write_grid_respects_indentation():
+        """The rendered grid must respect the current indentation level of the formatter."""
+        @click.command()
+        def cli():
+            formatter = click.HelpFormatter()
+            with formatter.section("Options"):
+                rows = [
+                    ("--help", "Show this message and exit."),
+                    ("--version", "Show the version and exit."),
+                ]
+                formatter.write_grid(rows, col_spacing=2)
+            click.echo(formatter.getvalue())
+    
+        runner = CliRunner()
+        result = runner.invoke(cli)
+>       assert result.exit_code == 0
+E       assert 1 == 0
+E        +  where 1 = <Result AttributeError("'HelpFormatter' object has no attribute 'write_grid'")>.exit_code
+
+tests/test_feature_help_formatter_grid_table_layout.py:99: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_respects_indentation
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________ test_write_grid_col_max_validation_and_wrapping ________________
+
+    def test_write_grid_col_max_validation_and_wrapping():
+        """Verify col_max validation and cell wrapping within constrained column widths."""
+        formatter = click.HelpFormatter(width=40)
+        with pytest.raises(ValueError):
+>           formatter.write_grid([("a", "b")], col_max=0)
+            ^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'HelpFormatter' object has no attribute 'write_grid'
+
+tests/test_feature_help_formatter_grid_table_layout.py:112: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_col_max_validation_and_wrapping
+1 failed in 0.08s
+
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________________________ test_write_grid_header_divider ________________________
+
+    def test_write_grid_header_divider():
+        """Verify header=True renders a distinct divider line below the first row."""
+        formatter = click.HelpFormatter(width=60)
+>       formatter.write_grid(
+        ^^^^^^^^^^^^^^^^^^^^
+            [("Name", "Value"), ("alpha", "1"), ("beta", "2")],
+            header=True,
+        )
+E       AttributeError: 'HelpFormatter' object has no attribute 'write_grid'
+
+tests/test_feature_help_formatter_grid_table_layout.py:130: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_feature_help_formatter_grid_table_layout.py::test_write_grid_header_divider
+1 failed in 0.08s
+
+

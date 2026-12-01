@@ -1,0 +1,7 @@
+[
+  "tests/test_feature_custom_regex_param_type.py::test_regex_basic_match",
+  "tests/test_feature_custom_regex_param_type.py::test_regex_validation_failure",
+  "tests/test_feature_custom_regex_param_type.py::test_regex_compiled_pattern_and_flags",
+  "tests/test_feature_custom_regex_param_type.py::test_regex_capture_groups",
+  "tests/test_feature_custom_regex_param_type.py::test_regex_missing_group_error"
+]

@@ -1,0 +1,155 @@
+diff --git a/src/click/formatting.py b/src/click/formatting.py
+index c4aa2de..38a0375 100644
+--- a/src/click/formatting.py
++++ b/src/click/formatting.py
+@@ -11,7 +11,7 @@ from .parser import _split_opt
+ FORCED_WIDTH: int | None = None
+ 
+ 
+-def measure_table(rows: cabc.Iterable[tuple[str, str]]) -> tuple[int, ...]:
++def measure_table(rows: cabc.Iterable[tuple[str, ...]]) -> tuple[int, ...]:
+     widths: dict[int, int] = {}
+ 
+     for row in rows:
+@@ -22,7 +22,7 @@ def measure_table(rows: cabc.Iterable[tuple[str, str]]) -> tuple[int, ...]:
+ 
+ 
+ def iter_rows(
+-    rows: cabc.Iterable[tuple[str, str]], col_count: int
++    rows: cabc.Iterable[tuple[str, ...]], col_count: int
+ ) -> cabc.Iterator[tuple[str, ...]]:
+     for row in rows:
+         yield row + ("",) * (col_count - len(row))
+@@ -270,6 +270,132 @@ class HelpFormatter:
+             else:
+                 self.write("\n")
+ 
++    def write_grid(
++        self,
++        rows: cabc.Iterable[cabc.Sequence[str]],
++        col_max: int | list[int] | tuple[int, ...] | None = None,
++        col_spacing: int = 2,
++        header: bool = False,
++    ) -> None:
++        """Writes a structured grid table into the buffer.
++
++        :param rows: an iterable of sequences representing rows of cells.
++        :param col_max: maximum constraints or overrides for column widths.
++        :param col_spacing: the number of spaces between adjacent columns.
++        :param header: whether the first row is a header row.
++        """
++        if col_spacing <= 0:
++            raise ValueError("col_spacing must be greater than zero")
++        if isinstance(col_max, int) and col_max <= 0:
++            raise ValueError("col_max must be greater than zero")
++        elif isinstance(col_max, (list, tuple)):
++            for m in col_max:
++                if m <= 0:
++                    raise ValueError("col_max values must be greater than zero")
++
++        rows_list = list(rows)
++        if not rows_list:
++            return
++
++        col_count = max(len(r) for r in rows_list)
++        normalized_rows = list(iter_rows(rows_list, col_count))
++        raw_widths = measure_table(normalized_rows)
++
++        # Resolve col_max per column
++        max_widths = []
++        for idx in range(col_count):
++            if isinstance(col_max, (list, tuple)):
++                limit = col_max[idx] if idx < len(col_max) else col_max[-1]
++            elif isinstance(col_max, int):
++                limit = col_max
++            else:
++                limit = None
++            max_widths.append(limit)
++
++        # Initial desired widths
++        widths = list(raw_widths)
++        if max_widths:
++            widths = [min(w, limit) if limit is not None else w for w, limit in zip(widths, max_widths)]
++
++        # Check available width constraint
++        # Total width = sum(widths) + col_spacing * (col_count - 1)
++        available_width = max(self.width - self.current_indent, 10)
++        total_spacing = col_spacing * (col_count - 1)
++
++        while sum(widths) + total_spacing > available_width:
++            # Find the widest column that can be shrunk
++            reducible = [idx for idx, w in enumerate(widths) if w > 1]
++            if not reducible:
++                break
++            # Shrink the largest column
++            widest_idx = max(reducible, key=lambda i: widths[i])
++            widths[widest_idx] -= 1
++
++        # Compute starting offsets for each column
++        col_offsets = [0]
++        for i in range(col_count - 1):
++            col_offsets.append(col_offsets[-1] + widths[i] + col_spacing)
++
++        for row_idx, row in enumerate(normalized_rows):
++            # Wrap text for each cell in the row
++            wrapped_cells = []
++            max_cell_lines = 1
++            for col_idx, cell in enumerate(row):
++                w = widths[col_idx]
++                # Wrap cell text
++                wrapped = wrap_text(cell, w, preserve_paragraphs=True)
++                lines = wrapped.splitlines() or [""]
++                wrapped_cells.append(lines)
++                max_cell_lines = max(max_cell_lines, len(lines))
++
++            # Print line by line for this row
++            for line_idx in range(max_cell_lines):
++                self.write(" " * self.current_indent)
++                line_content_written = False
++                for col_idx in range(col_count):
++                    lines = wrapped_cells[col_idx]
++                    cell_line = lines[line_idx] if line_idx < len(lines) else ""
++                    
++                    offset = col_offsets[col_idx]
++                    # Print leading spaces to reach column offset if not first column
++                    if col_idx > 0:
++                        current_line_len = sum(len(x) for x in self.buffer[-2:]) # approximate or track
++                        # Better: compute padding relative to start of indent
++                        pass
++
++                # Let's do a cleaner line assembly per row line:
++                line_str = ""
++                for col_idx in range(col_count):
++                    lines = wrapped_cells[col_idx]
++                    cell_line = lines[line_idx] if line_idx < len(lines) else ""
++                    target_offset = col_offsets[col_idx]
++                    
++                    if col_idx == 0:
++                        line_str += cell_line
++                    else:
++                        # Pad from end of previous column to target offset
++                        current_len = term_len(line_str)
++                        needed_pad = target_offset - current_len
++                        line_str += " " * max(needed_pad, col_spacing) + cell_line
++                
++                self.write(line_str + "\n")
++
++            if header and row_idx == 0:
++                # Optional: render header divider or distinct formatting if specified
++                # A simple divider line matching the widths and spacing
++                divider_str = ""
++                for col_idx in range(col_count):
++                    w = widths[col_idx]
++                    target_offset = col_offsets[col_idx]
++                    div_piece = "-" * w
++                    if col_idx == 0:
++                        divider_str += div_piece
++                    else:
++                        current_len = term_len(divider_str)
++                        needed_pad = target_offset - current_len
++                        divider_str += " " * max(needed_pad, col_spacing) + div_piece
++                self.write(" " * self.current_indent + divider_str + "\n")
++
+     @contextmanager
+     def section(self, name: str) -> cabc.Generator[None]:
+         """Helpful context manager that writes a paragraph, a heading,

@@ -1,0 +1,11 @@
+[
+  "tests/test_feature_subcommand_aliases.py::test_command_alias_initialization",
+  "tests/test_feature_subcommand_aliases.py::test_add_command_aliases",
+  "tests/test_feature_subcommand_aliases.py::test_command_execution_via_alias",
+  "tests/test_feature_subcommand_aliases.py::test_alias_precedence",
+  "tests/test_feature_subcommand_aliases.py::test_help_formatting_with_aliases",
+  "tests/test_feature_subcommand_aliases.py::test_shell_completion_with_aliases",
+  "tests/test_feature_subcommand_aliases.py::test_list_commands_only_primary_names",
+  "tests/test_feature_subcommand_aliases.py::test_alias_validation_and_deduplication",
+  "tests/test_feature_subcommand_aliases.py::test_hypothesis_alias_deduplication"
+]

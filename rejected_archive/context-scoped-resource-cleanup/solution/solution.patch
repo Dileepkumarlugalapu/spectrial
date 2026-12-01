@@ -1,0 +1,65 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index e4b6b57..9d80241 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -341,6 +341,7 @@ class Context:
+     _parameter_source: dict[str, ParameterSource]
+     _param_default_explicit: dict[str, bool]
+     _exit_stack: ExitStack
++    _finalizers: list[t.Callable[[], t.Any]]
+ 
+     def __init__(
+         self,
+@@ -516,6 +517,7 @@ class Context:
+         # and both fall back to their default value.
+         self._param_default_explicit = {}
+         self._exit_stack = ExitStack()
++        self._finalizers = []
+ 
+     @property
+     def protected_args(self) -> list[str]:
+@@ -690,6 +692,14 @@ class Context:
+         """
+         return self._exit_stack.callback(f)
+ 
++    def add_finalizer(self, finalizer: t.Callable[[], t.Any]) -> None:
++        """Register a cleanup callback that executes automatically when the
++        context scope exits, in Last-In, First-Out (LIFO) order.
++
++        :param finalizer: The callable to execute on teardown.
++        """
++        self._finalizers.append(finalizer)
++
+     def close(self) -> None:
+         """Invoke all close callbacks registered with
+         :meth:`call_on_close`, and exit all context managers entered
+@@ -709,9 +719,26 @@ class Context:
+ 
+         :return: Whatever ``exit_stack.__exit__()`` returns.
+         """
+-        exit_result = self._exit_stack.__exit__(exc_type, exc_value, tb)
+-        # In case the context is reused, create a new exit stack.
+-        self._exit_stack = ExitStack()
++        try:
++            exit_result = self._exit_stack.__exit__(exc_type, exc_value, tb)
++        finally:
++            # In case the context is reused, create a new exit stack.
++            self._exit_stack = ExitStack()
++
++            finalizers = self._finalizers
++            self._finalizers = []
++
++            first_exc: BaseException | None = None
++            while finalizers:
++                finalizer = finalizers.pop()
++                try:
++                    finalizer()
++                except BaseException as e:
++                    if first_exc is None:
++                        first_exc = e
++
++            if first_exc is not None:
++                raise first_exc
+ 
+         return exit_result
+ 

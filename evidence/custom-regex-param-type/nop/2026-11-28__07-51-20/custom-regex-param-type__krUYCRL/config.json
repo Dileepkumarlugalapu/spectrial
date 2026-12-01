@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "tasks_portfolio/custom-regex-param-type"
+    },
+    "trial_name": "custom-regex-param-type__krUYCRL",
+    "trials_dir": "evidence/custom-regex-param-type/nop/2026-11-28__07-51-20",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "fa1f52ca-0c2e-4f2e-b72a-b661fa2e0e25"
+}

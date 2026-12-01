@@ -1,0 +1,8 @@
+[
+  "tests/test_feature_context_metadata_namespaced_store.py::test_set_and_get_meta_basic",
+  "tests/test_feature_context_metadata_namespaced_store.py::test_get_meta_non_existent_returns_default",
+  "tests/test_feature_context_metadata_namespaced_store.py::test_ensure_meta_value_and_callable",
+  "tests/test_feature_context_metadata_namespaced_store.py::test_backward_compatibility_ctx_meta",
+  "tests/test_feature_context_metadata_namespaced_store.py::test_non_hashable_key_raises_error",
+  "tests/test_feature_context_metadata_namespaced_store.py::test_hypothesis_meta_roundtrip"
+]

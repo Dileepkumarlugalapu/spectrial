@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "task_id": "help-formatter-grid-table-layout",
+  "repo": "pallets/click",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "harbor_version": "0.25.0",
+  "status": "VERIFIED",
+  "rejection_reasons": [],
+  "nop_check": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exceptions": 0,
+    "runtime_sec": 22.25,
+    "result_path": "evidence/help-formatter-grid-table-layout/nop/2026-11-28__07-52-28/result.json"
+  },
+  "oracle_runs": [
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 22.25,
+      "result_path": "evidence/help-formatter-grid-table-layout/oracle_1/2026-11-28__07-52-50/result.json"
+    },
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 22.25,
+      "result_path": "evidence/help-formatter-grid-table-layout/oracle_2/2026-11-28__07-53-12/result.json"
+    }
+  ],
+  "blind_convergence_reward": 1.0,
+  "blind_convergence_note": "Blind Convergence Evidence, not mathematical proof of unambiguity.",
+  "leakage_report": {
+    "passed": true,
+    "violations": []
+  },
+  "mutation_report": {
+    "total_mutants": 8,
+    "killed_mutants": 3,
+    "surviving_mutants": 5,
+    "kill_rate": 0.375,
+    "items": [
+      {
+        "file": "src/click/formatting.py",
+        "line": 278,
+        "kind": "BoolConst",
+        "description": "Flipped False -> True",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 287,
+        "kind": "CompareOp",
+        "description": "Flipped LtE -> Gt",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 325,
+        "kind": "CompareOp",
+        "description": "Flipped Gt -> LtE",
+        "killed": true,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 289,
+        "kind": "CompareOp",
+        "description": "Flipped LtE -> Gt",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 354,
+        "kind": "BoolConst",
+        "description": "Flipped False -> True",
+        "killed": false,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 383,
+        "kind": "CompareOp",
+        "description": "Flipped Eq -> NotEq",
+        "killed": true,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 293,
+        "kind": "CompareOp",
+        "description": "Flipped LtE -> Gt",
+        "killed": true,
+        "error": null
+      },
+      {
+        "file": "src/click/formatting.py",
+        "line": 308,
+        "kind": "CompareOp",
+        "description": "Flipped Lt -> GtE",
+        "killed": false,
+        "error": null
+      }
+    ]
+  },
+  "fail_to_pass_count": 7,
+  "pass_to_pass_count": 1
+}

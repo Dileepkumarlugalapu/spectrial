@@ -1,0 +1,58 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index e4b6b57..73deb16 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -635,6 +635,53 @@ class Context:
+         """
+         return self._meta
+ 
++    def set_meta(self, namespace: str, key: str, value: t.Any) -> None:
++        """Stores a value under a specific ``namespace`` and ``key`` in
++        :attr:`meta`.
++
++        If the namespace dictionary does not yet exist within ``ctx.meta``,
++        it is created automatically.
++
++        .. versionadded:: 8.5.1
++        """
++        ns_dict = self._meta.setdefault(namespace, {})
++        ns_dict[key] = value
++
++    def get_meta(self, namespace: str, key: str, default: t.Any = None) -> t.Any:
++        """Retrieves a value stored under the specified ``namespace`` and
++        ``key`` in :attr:`meta`.
++
++        If the namespace or key does not exist, returns ``default``.
++
++        .. versionadded:: 8.5.1
++        """
++        ns_dict = self._meta.get(namespace)
++        if ns_dict is not None:
++            return ns_dict.get(key, default)
++        return default
++
++    def ensure_meta(self, namespace: str, key: str, default: t.Any = None) -> t.Any:
++        """Acts similarly to ``dict.setdefault`` for namespaced data in
++        :attr:`meta`.
++
++        If the namespace does not exist, it is created. If the key exists,
++        returns its current value. Otherwise, sets it to ``default`` (or calls
++        it if it is callable) and returns the value.
++
++        .. versionadded:: 8.5.1
++        """
++        ns_dict = self._meta.setdefault(namespace, {})
++        if key in ns_dict:
++            return ns_dict[key]
++
++        if callable(default):
++            value = default()
++        else:
++            value = default
++
++        ns_dict[key] = value
++        return value
++
+     def make_formatter(self) -> HelpFormatter:
+         """Creates the :class:`~click.HelpFormatter` for the help and
+         usage output.

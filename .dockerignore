@@ -1,0 +1,9 @@
+.venv/
+.git/
+work/
+evidence/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.hypothesis/

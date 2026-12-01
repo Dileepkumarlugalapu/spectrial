@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "evidence/help-formatter-grid-table-layout/oracle_1",
+    "tasks": [
+        {
+            "path": "tasks_portfolio/help-formatter-grid-table-layout"
+        }
+    ]
+}

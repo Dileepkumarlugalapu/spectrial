@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "custom-exception-exit-code-mapping",
+    "failure_class": "QUALITY_FAILURE",
+    "reason": "Feature tests unexpectedly PASSED on untouched baseline!"
+  },
+  {
+    "slug": "streamlined-atomic-file-utils",
+    "failure_class": "SYNTHESIS_FAILURE",
+    "reason": "Failed to synthesize passing patch after 4 attempts:\n\nImportError while loading conftest '/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/tests/conftest.py'.\n/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/tests/conftest.py:3: in <module>\n    from click.testing import CliRunner\n/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/src/click/__init"
+  },
+  {
+    "slug": "shell-completion-candidate-descriptions",
+    "failure_class": "MODEL_FAILURE",
+    "reason": "Failed to synthesize passing patch after 4 attempts:\nEdit application error: Target snippet not found in src/click/shell_completion.py: '    def __init__(\\n        self,\\n        value: _ValueT_co,\\n        type: str = \"plain\",\\n        **kwargs: t.Any,\\n    ) -'"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_finalizer_basic_execution",
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_finalizer_lifo_order",
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_finalizer_executes_on_exception",
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_nested_contexts_independent_finalizers",
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_empty_finalizer_list",
+  "tests/test_feature_context_scoped_resource_cleanup.py::test_multiple_finalizers_exception_robustness"
+]

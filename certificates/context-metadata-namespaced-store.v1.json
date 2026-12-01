@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "task_id": "context-metadata-namespaced-store",
+  "repo": "pallets/click",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "harbor_version": "0.25.0",
+  "status": "VERIFIED",
+  "rejection_reasons": [],
+  "nop_check": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exceptions": 0,
+    "runtime_sec": 25.12,
+    "result_path": "work/harbor_runs/context-metadata-namespaced-store/nop/2026-11-27__21-48-38/result.json"
+  },
+  "oracle_runs": [
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 23.33,
+      "result_path": "work/harbor_runs/context-metadata-namespaced-store/oracle_1/2026-11-27__21-49-03/result.json"
+    },
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 23.53,
+      "result_path": "work/harbor_runs/context-metadata-namespaced-store/oracle_2/2026-11-27__21-49-26/result.json"
+    }
+  ],
+  "blind_convergence_reward": 1.0,
+  "blind_convergence_note": "Blind Convergence Evidence, not mathematical proof of unambiguity.",
+  "leakage_report": {
+    "passed": true,
+    "violations": []
+  },
+  "mutation_report": {
+    "total_mutants": 1,
+    "killed_mutants": 1,
+    "surviving_mutants": 0,
+    "kill_rate": 1.0,
+    "items": [
+      {
+        "file": "src/click/core.py",
+        "line": 674,
+        "kind": "CompareOp",
+        "description": "Flipped In -> NotIn",
+        "killed": true,
+        "error": null
+      }
+    ]
+  },
+  "fail_to_pass_count": 6,
+  "pass_to_pass_count": 1
+}

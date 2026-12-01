@@ -1,0 +1,13 @@
+{
+    "jobs_dir": "evidence/custom-regex-param-type/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/custom-regex-param-type"
+        }
+    ]
+}

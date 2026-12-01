@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "task_id": "context-scoped-resource-cleanup",
+  "repo": "pallets/click",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "harbor_version": "0.25.0",
+  "status": "REJECTED",
+  "rejection_reasons": [
+    "nop check failed: reward=0.166667, exc=0",
+    "Mutation check was skipped or produced 0 diff-scoped mutants."
+  ],
+  "nop_check": {
+    "agent": "nop",
+    "reward": 0.166667,
+    "exceptions": 0,
+    "runtime_sec": 22.34,
+    "result_path": "work/harbor_runs/context-scoped-resource-cleanup/nop/2026-11-27__21-30-49/result.json"
+  },
+  "oracle_runs": [
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 22.06,
+      "result_path": "work/harbor_runs/context-scoped-resource-cleanup/oracle_1/2026-11-27__21-31-11/result.json"
+    },
+    {
+      "agent": "oracle",
+      "reward": 1.0,
+      "exceptions": 0,
+      "runtime_sec": 21.84,
+      "result_path": "work/harbor_runs/context-scoped-resource-cleanup/oracle_2/2026-11-27__21-31-33/result.json"
+    }
+  ],
+  "blind_convergence_reward": 0.833333,
+  "blind_convergence_note": "Blind Convergence Evidence, not mathematical proof of unambiguity.",
+  "leakage_report": {
+    "passed": true,
+    "violations": []
+  },
+  "mutation_report": {
+    "total_mutants": 0,
+    "killed_mutants": 0,
+    "surviving_mutants": 0,
+    "kill_rate": 0.0,
+    "items": []
+  },
+  "fail_to_pass_count": 6,
+  "pass_to_pass_count": 1
+}
