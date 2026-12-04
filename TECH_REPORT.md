@@ -46,7 +46,7 @@ Most automated coding-task generators trust their own outputs once a single LLM-
 | 1 | `subcommand-aliases` *(Pilot)* | `core.py` | `0.0` | `1.0, 1.0` | `1.0` | `9` | `4/4` (`100%`) |
 | 2 | `comprehensive-cli-testing-assertions` | `testing.py` | `0.0` | `1.0, 1.0` | `1.0` | `7` | `5/5` (`100%`) |
 | 3 | `custom-regex-param-type` | `types.py` | `0.0` | `1.0, 1.0` | `1.0` | `5` | `1/1` (`100%`) |
-| 4 | `help-formatter-grid-table-layout` | `formatting.py` | `0.0` | `1.0, 1.0` | `1.0` | `7` | `3/8` (`37.5%`, up from `2/8` in v1) |
+| 4 | `help-formatter-grid-table-layout` | `formatting.py` | `0.0` | `1.0, 1.0` | `1.0` | `7` | `4/8` (`50%`, up from `2/8` in v1) |
 | 5 | `context-metadata-namespaced-store` | `core.py` | `0.0` | `1.0, 1.0` | `1.0` | `6` | `1/1` (`100%`) |
 
 All 5 packages are consolidated in `tasks_portfolio/` and independently reproducible without any LLM API key via:
@@ -54,10 +54,21 @@ All 5 packages are consolidated in `tasks_portfolio/` and independently reproduc
 spectrial verify-portfolio --tasks-dir ./tasks_portfolio --evidence-dir ./evidence
 ```
 
+### Real Coding-Agent Benchmark (`terminus-2` via Harbor)
+All 5 verified tasks were also evaluated end-to-end inside Docker using Harbor's built-in `terminus-2` agent (`gemini/gemini-3.5-flash-lite`), proving solvability from `instruction.md` alone across a ~4× token-effort gradient ([benchmarks/agent_summary.json](benchmarks/agent_summary.json)):
+
+| Task | Agent | Reward | Input Tokens | Output Tokens |
+|---|---|---:|---:|---:|
+| `context-metadata-namespaced-store` | `terminus-2` | `1.0` | `296,119` | `8,139` |
+| `comprehensive-cli-testing-assertions` | `terminus-2` | `1.0` | `496,184` | `13,272` |
+| `custom-regex-param-type` | `terminus-2` | `1.0` | `825,553` | `16,996` |
+| `subcommand-aliases` | `terminus-2` | `1.0` | `1,122,000` | `18,561` |
+| `help-formatter-grid-table-layout` | `terminus-2` | `1.0` | `1,151,006` | `24,540` |
+
 ---
 
 ## 5. Failure Analysis & Rejected Candidates
 Documented rejections are preserved in `rejected_archive/` and `reports/batch_failures.v1.json`:
-- **Batch 3 (`0/8` yield):** Revealed that `0/8` were `PROVIDER_ERROR`s; `5` failed `SYNTHESIS_FAILURE` due to missing `src/click/__init__.py` export context, `1` failed `QUALITY_FAILURE` (tests passed on baseline), and `2` (`interactive-multi-select-prompt`, `context-scoped-resource-cleanup`) were `REJECTED` by Harbor (`nop = 0.6` and `0.167`).
-- **Batch 4 (`3/6` = `50%` yield):** After adding controlled `__init__.py` context and per-test baseline failure enforcement, `3` passed all gates and `3` were cleanly rejected (`1 QUALITY_FAILURE`, `1 SYNTHESIS_FAILURE`, `1 MODEL_FAILURE`).
-- **Formatter Mutation Pass:** `help-formatter-grid-table-layout` v1 had `2/8` (`25%`) mutant kills; adding 2 boundary/header tests raised kill rate to `3/8` (`37.5%`) in the reconciled `verify-portfolio` run, while transparently retaining the 5 remaining survivors (including 1 equivalent dead-code mutant on line 354) and preserving `certificates/help-formatter-grid-table-layout.v1.json`.
+- **Batch 3 (`0/8` yield):** `2` candidates reached Harbor and were `REJECTED` (`interactive-multi-select-prompt` with `nop = 0.6`, `context-scoped-resource-cleanup` with `nop = 0.166667`, preserved in `rejected_archive/`); the other candidates failed earlier during authoring/synthesis before Harbor packaging.
+- **Batch 4 (`3/6` = `50%` yield):** After adding controlled `__init__.py` context and per-test baseline failure enforcement, `3` passed all gates and `3` were cleanly rejected (`1 QUALITY_FAILURE`, `1 SYNTHESIS_FAILURE`, `1 MODEL_FAILURE`, logged in `reports/batch_failures.v1.json`).
+- **Formatter Mutation Pass:** `help-formatter-grid-table-layout` v1 had `2/8` (`25%`) mutant kills; adding 2 boundary/header tests raised kill rate to `4/8` (`50%`) deterministically (with `PYTHONDONTWRITEBYTECODE=1` and `-p no:cacheprovider`), while transparently retaining the 4 remaining survivors (including 1 equivalent dead-code mutant on line 354) and preserving `certificates/help-formatter-grid-table-layout.v1.json`.

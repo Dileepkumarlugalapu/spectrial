@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks_portfolio/context-metadata-namespaced-store"
+    },
+    "trial_name": "context-metadata-namespaced-stor__MvLqJhq",
+    "trials_dir": "benchmarks/context-metadata-namespaced-store/2026-12-04__06-55-42",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "gemini/gemini-3.5-flash-lite"
+    },
+    "job_id": "884a12cb-eef1-4a1a-a35c-f240711476dc"
+}

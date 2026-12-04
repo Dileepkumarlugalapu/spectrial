@@ -1,0 +1,1384 @@
+[?2004hroot@b74175616b3b:/app# asciinema rec --stdin /logs/agent/recording.cast
+[?2004l[0;32masciinema: recording asciicast to /logs/agent/recording.cast[0m
+[0;32masciinema: press <ctrl-d> or type "exit" when you're done[0m
+[?2004hroot@b74175616b3b:/app# clear
+[?2004l[H[J[3J[?2004hroot@b74175616b3b:/app# find . -maxdepth 3 -not -path '*/.*'
+[?2004l.
+./src
+./src/click
+./src/click/testing.py
+./src/click/py.typed
+./src/click/exceptions.py
+./src/click/termui.py
+./src/click/globals.py
+./src/click/core.py
+./src/click/__init__.py
+./src/click/_compat.py
+./src/click/formatting.py
+./src/click/utils.py
+./src/click/shell_completion.py
+./src/click/_textwrap.py
+./src/click/types.py
+./src/click/_utils.py
+./src/click/_winconsole.py
+./src/click/parser.py
+./src/click/decorators.py
+./src/click/_termui_impl.py
+./docs
+./docs/prompts.md
+./docs/why.md
+./docs/extending-click.md
+./docs/arguments.md
+./docs/license.md
+./docs/shell-completion.md
+./docs/complex.md
+./docs/commands.md
+./docs/virtualenv.md
+./docs/advanced.md
+./docs/entry-points.md
+./docs/contributing.md
+./docs/faqs.md
+./docs/command-line-reference.md
+./docs/_static
+./docs/_static/click-logo.svg
+./docs/_static/click-icon.svg
+./docs/_static/click-name.svg
+./docs/upgrade-guides.md
+./docs/utils.md
+./docs/setuptools.md
+./docs/documentation.md
+./docs/commands-and-groups.md
+./docs/unicode-support.md
+./docs/design-opinions.md
+./docs/standalone-apps-nuitka.md
+./docs/changes.md
+./docs/click-concepts.md
+./docs/support-multiple-versions.md
+./docs/quickstart.md
+./docs/exceptions.md
+./docs/parameters.md
+./docs/options.md
+./docs/testing.md
+./docs/contrib.md
+./docs/option-decorators.md
+./docs/handling-files.md
+./docs/wincmd.md
+./docs/index.md
+./docs/api.md
+./docs/parameter-types.md
+./docs/standalone-apps-briefcase.md
+./docs/conf.py
+./pyproject.toml
+./README.md
+./CHANGES.md
+./examples
+./examples/completion
+./examples/completion/completion.py
+./examples/completion/pyproject.toml
+./examples/completion/README
+./examples/complex
+./examples/complex/pyproject.toml
+./examples/complex/complex
+./examples/complex/README
+./examples/naval
+./examples/naval/naval.py
+./examples/naval/pyproject.toml
+./examples/naval/README
+./examples/colors
+./examples/colors/colors.py
+./examples/colors/pyproject.toml
+./examples/colors/README
+./examples/termui
+./examples/termui/pyproject.toml
+./examples/termui/termui.py
+./examples/termui/README
+./examples/README
+./examples/repo
+./examples/repo/pyproject.toml
+./examples/repo/README
+./examples/repo/repo.py
+./examples/imagepipe
+./examples/imagepipe/pyproject.toml
+./examples/imagepipe/example02.jpg
+./examples/imagepipe/imagepipe.py
+./examples/imagepipe/README
+./examples/imagepipe/example01.jpg
+./examples/validation
+./examples/validation/pyproject.toml
+./examples/validation/README
+./examples/validation/validation.py
+./examples/aliases
+./examples/aliases/pyproject.toml
+./examples/aliases/aliases.ini
+./examples/aliases/README
+./examples/aliases/aliases.py
+./examples/inout
+./examples/inout/inout.py
+./examples/inout/pyproject.toml
+./examples/inout/README
+./tests
+./tests/test_deprecations.py
+./tests/test_commands.py
+./tests/test_testing.py
+./tests/test_normalization.py
+./tests/test_parser.py
+./tests/test_termui.py
+./tests/test_custom_classes.py
+./tests/test_imports.py
+./tests/typing
+./tests/typing/typing_prompt.py
+./tests/typing/typing_progressbar.py
+./tests/typing/typing_path.py
+./tests/typing/typing_aliased_group.py
+./tests/typing/typing_options.py
+./tests/typing/typing_password_option.py
+./tests/typing/typing_version_option.py
+./tests/typing/typing_help_option.py
+./tests/typing/typing_simple_example.py
+./tests/typing/typing_edit.py
+./tests/typing/typing_group_kw_options.py
+./tests/typing/typing_confirmation_option.py
+./tests/test_compat.py
+./tests/test_stream_lifecycle.py
+./tests/test_types
+./tests/test_types/test_convert_type.py
+./tests/test_types/test_FuncParamType.py
+./tests/test_types/test_Path.py
+./tests/test_types/test_ParamType.py
+./tests/test_types/test_FloatRange.py
+./tests/test_types/test_IntRange.py
+./tests/test_types/__init__.py
+./tests/test_types/test_Choice.py
+./tests/test_types/test_File.py
+./tests/conftest.py
+./tests/test_defaults.py
+./tests/test_context.py
+./tests/test_abort_interrupt.py
+./tests/test_shell_completion.py
+./tests/test_formatting.py
+./tests/test_arguments.py
+./tests/test_chain.py
+./tests/test_info_dict.py
+./tests/test_basic.py
+./tests/test_exceptions
+./tests/test_exceptions/test_FileError.py
+./tests/test_exceptions/__init__.py
+./tests/test_command_decorators.py
+./tests/test_options.py
+./tests/test_utils
+./tests/test_utils/test_prompt.py
+./tests/test_utils/test_KeepOpenFile.py
+./tests/test_utils/test_echo_via_pager.py
+./tests/test_utils/test_echo.py
+./tests/test_utils/test_sentinel.py
+./tests/test_utils/test__detect_program_name.py
+./tests/test_utils/__init__.py
+./tests/test_utils/test_style.py
+./tests/test_utils/test_open_file.py
+./tests/test_utils/test__expand_args.py
+./tests/test_utils/test_format_filename.py
+./tests/test_utils/test_LazyFile.py
+./tests/test_utils/test_make_default_short_help.py
+./tests/test_utils/test_confirm.py
+./uv.lock
+./LICENSE.txt
+[?2004hroot@b74175616b3b:/app# python3 -c 'import inspect, click.testing; print(inspect.getsource(click.testing.Result))'
+[?2004lclass Result:
+    """Holds the captured result of an invoked CLI script.
+
+    :param runner: The runner that created the result
+    :param stdout_bytes: The standard output as bytes.
+    :param stderr_bytes: The standard error as bytes.
+    :param output_bytes: A mix of ``stdout_bytes`` and ``stderr_bytes``, as the
+        user would see  it in its terminal.
+    :param return_value: The value returned from the invoked command.
+    :param exit_code: The exit code as integer.
+    :param exception: The exception that happened if one did.
+    :param exc_info: Exception information (exception type, exception instance,
+        traceback type).
+
+    .. versionchanged:: 8.2
+        ``stderr_bytes`` no longer optional, ``output_bytes`` introduced and
+        ``mix_stderr`` has been removed.
+
+    .. versionadded:: 8.0
+        Added ``return_value``.
+    """
+
+    runner: CliRunner
+    stdout_bytes: bytes
+    stderr_bytes: bytes
+    output_bytes: bytes
+    return_value: t.Any
+    exit_code: int
+    exception: BaseException | None
+    exc_info: ExceptionInfo | None
+
+    def __init__(
+        self,
+        runner: CliRunner,
+        stdout_bytes: bytes,
+        stderr_bytes: bytes,
+        output_bytes: bytes,
+        return_value: t.Any,
+        exit_code: int,
+        exception: BaseException | None,
+        exc_info: ExceptionInfo | None = None,
+    ) -> None:
+        self.runner = runner
+        self.stdout_bytes = stdout_bytes
+        self.stderr_bytes = stderr_bytes
+        self.output_bytes = output_bytes
+        self.return_value = return_value
+        self.exit_code = exit_code
+        self.exception = exception
+        self.exc_info = exc_info
+
+    @property
+    def output(self) -> str:
+        """The terminal output as unicode string, as the user would see it.
+
+        .. versionchanged:: 8.2
+            No longer a proxy for ``self.stdout``. Now has its own independent stream
+            that is mixing `<stdout>` and `<stderr>`, in the order they were written.
+        """
+        return self.output_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stdout(self) -> str:
+        """The standard output as unicode string."""
+        return self.stdout_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stderr(self) -> str:
+        """The standard error as unicode string.
+
+        .. versionchanged:: 8.2
+            No longer raise an exception, always returns the `<stderr>` string.
+        """
+        return self.stderr_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    def __repr__(self) -> str:
+        exc_str = repr(self.exception) if self.exception else "okay"
+        return f"<{type(self).__name__} {exc_str}>"
+
+[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[1m===================================================================== test session starts ======================================================================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.170.18
+[1mcollecting ... [0m[1mcollected 45 items                                                                                                                                             [0m
+
+tests/test_testing.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                      [100%][0m
+
+[32m================================================================ [32m[1m44 passed[0m, [33m1 skipped[0m[32m in 0.54s[0m[32m =================================================================[0m
+[?2004hroot@b74175616b3b:/app# python3 -c 'with open("tests/test_testing.py") as f: print("".join(f.readlines()[:100]))'
+[?2004limport faulthandler
+import io
+import os
+import pdb
+import sys
+from io import BytesIO
+
+import pytest
+
+import click
+from click.exceptions import ClickException
+from click.testing import CliRunner
+from click.utils import _get_binary_stream
+
+
+def test_runner():
+    @click.command()
+    def test():
+        i = _get_binary_stream("stdin")
+        o = _get_binary_stream("stdout")
+        while True:
+            chunk = i.read(4096)
+            if not chunk:
+                break
+            o.write(chunk)
+            o.flush()
+
+    runner = CliRunner()
+    result = runner.invoke(test, input="Hello World!\n")
+    assert not result.exception
+    assert result.output == "Hello World!\n"
+
+
+def test_echo_stdin_stream():
+    @click.command()
+    def test():
+        i = _get_binary_stream("stdin")
+        o = _get_binary_stream("stdout")
+        while True:
+            chunk = i.read(4096)
+            if not chunk:
+                break
+            o.write(chunk)
+            o.flush()
+
+    runner = CliRunner(echo_stdin=True)
+    result = runner.invoke(test, input="Hello World!\n")
+    assert not result.exception
+    assert result.output == "Hello World!\nHello World!\n"
+
+
+def test_echo_stdin_prompts():
+    @click.command()
+    def test_python_input():
+        foo = input("Foo: ")
+        click.echo(f"foo={foo}")
+
+    runner = CliRunner(echo_stdin=True)
+    result = runner.invoke(test_python_input, input="bar bar\n")
+    assert not result.exception
+    assert result.output == "Foo: bar bar\nfoo=bar bar\n"
+
+    @click.command()
+    @click.option("--foo", prompt=True)
+    def test_prompt(foo):
+        click.echo(f"foo={foo}")
+
+    result = runner.invoke(test_prompt, input="bar bar\n")
+    assert not result.exception
+    assert result.output == "Foo: bar bar\nfoo=bar bar\n"
+
+    @click.command()
+    @click.option("--foo", prompt=True, hide_input=True)
+    def test_hidden_prompt(foo):
+        click.echo(f"foo={foo}")
+
+    result = runner.invoke(test_hidden_prompt, input="bar bar\n")
+    assert not result.exception
+    assert result.output == "Foo: \nfoo=bar bar\n"
+
+    @click.command()
+    @click.option("--foo", prompt=True)
+    @click.option("--bar", prompt=True)
+    def test_multiple_prompts(foo, bar):
+        click.echo(f"foo={foo}, bar={bar}")
+
+    result = runner.invoke(test_multiple_prompts, input="one\ntwo\n")
+    assert not result.exception
+    assert result.output == "Foo: one\nBar: two\nfoo=one, bar=two\n"
+
+
+def test_runner_with_stream():
+    @click.command()
+    def test():
+        i = _get_binary_stream("stdin")
+        o = _get_binary_stream("stdout")
+        while True:
+            chunk = i.read(4096)
+            if not chunk:
+                break
+
+[?2004hroot@b74175616b3b:/app# python3 -c 'with open("src/click/testing.py") as f: print("".join(f.readlines()[:40]))'
+[?2004lfrom __future__ import annotations
+
+import collections.abc as cabc
+import contextlib
+import io
+import os
+import pdb
+import shlex
+import sys
+import tempfile
+import typing as t
+from types import TracebackType
+
+from . import _compat
+from . import formatting
+from . import termui
+from . import utils
+from ._compat import _find_binary_reader
+
+if t.TYPE_CHECKING:
+    from _typeshed import ReadableBuffer
+
+    from .core import Command
+
+if sys.platform == "win32":
+    CaptureMode: t.TypeAlias = t.Literal["sys"]  # pyright: ignore[reportRedeclaration]
+else:
+    CaptureMode: t.TypeAlias = t.Literal["sys", "fd"]  # pyright: ignore[reportRedeclaration]
+ExceptionInfo: t.TypeAlias = tuple[type[BaseException], BaseException, TracebackType]
+
+
+class EchoingStdin:
+    _input: t.BinaryIO
+    _output: t.BinaryIO
+    _paused: bool
+
+    def __init__(self, input: t.BinaryIO, output: t.BinaryIO) -> None:
+        self._input = input
+        self._output = output
+        self._paused = False
+
+[?2004hroot@b74175616b3b:/app# python3 -c 'import json, re; print("modules available")'
+[?2004lmodules available
+[?2004hroot@b74175616b3b:/app# grep -n "class Result" src/click/testing.py
+[?2004l231:class Result:
+[?2004hroot@b74175616b3b:/app# python3 -c 'with open("src/click/testing.py") as f: lines = f.readlines(); print("".join(lines[215:320]))'
+[?2004l        rv = _find_binary_reader(t.cast("t.IO[t.Any]", input))
+
+        if rv is not None:
+            return rv
+
+        raise TypeError("Could not find binary reader for input stream.")
+
+    if input is None:
+        input = b""
+    elif isinstance(input, str):
+        input = input.encode(charset)
+
+    return io.BytesIO(input)
+
+
+class Result:
+    """Holds the captured result of an invoked CLI script.
+
+    :param runner: The runner that created the result
+    :param stdout_bytes: The standard output as bytes.
+    :param stderr_bytes: The standard error as bytes.
+    :param output_bytes: A mix of ``stdout_bytes`` and ``stderr_bytes``, as the
+        user would see  it in its terminal.
+    :param return_value: The value returned from the invoked command.
+    :param exit_code: The exit code as integer.
+    :param exception: The exception that happened if one did.
+    :param exc_info: Exception information (exception type, exception instance,
+        traceback type).
+
+    .. versionchanged:: 8.2
+        ``stderr_bytes`` no longer optional, ``output_bytes`` introduced and
+        ``mix_stderr`` has been removed.
+
+    .. versionadded:: 8.0
+        Added ``return_value``.
+    """
+
+    runner: CliRunner
+    stdout_bytes: bytes
+    stderr_bytes: bytes
+    output_bytes: bytes
+    return_value: t.Any
+    exit_code: int
+    exception: BaseException | None
+    exc_info: ExceptionInfo | None
+
+    def __init__(
+        self,
+        runner: CliRunner,
+        stdout_bytes: bytes,
+        stderr_bytes: bytes,
+        output_bytes: bytes,
+        return_value: t.Any,
+        exit_code: int,
+        exception: BaseException | None,
+        exc_info: ExceptionInfo | None = None,
+    ) -> None:
+        self.runner = runner
+        self.stdout_bytes = stdout_bytes
+        self.stderr_bytes = stderr_bytes
+        self.output_bytes = output_bytes
+        self.return_value = return_value
+        self.exit_code = exit_code
+        self.exception = exception
+        self.exc_info = exc_info
+
+    @property
+    def output(self) -> str:
+        """The terminal output as unicode string, as the user would see it.
+
+        .. versionchanged:: 8.2
+            No longer a proxy for ``self.stdout``. Now has its own independent stream
+            that is mixing `<stdout>` and `<stderr>`, in the order they were written.
+        """
+        return self.output_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stdout(self) -> str:
+        """The standard output as unicode string."""
+        return self.stdout_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stderr(self) -> str:
+        """The standard error as unicode string.
+
+        .. versionchanged:: 8.2
+            No longer raise an exception, always returns the `<stderr>` string.
+        """
+        return self.stderr_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    def __repr__(self) -> str:
+        exc_str = repr(self.exception) if self.exception else "okay"
+        return f"<{type(self).__name__} {exc_str}>"
+
+
+class CliRunner:
+    """The CLI runner provides functionality to invoke a Click command line
+    script for unittesting purposes in a isolated environment.  This only
+    works in single-threaded systems without any concurrency as it changes the
+
+[?2004hroot@b74175616b3b:/app# python3 -c '
+[?2004l[?2004h> with open("src/click/testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> # Add imports if not present
+[?2004l[?2004h> if "import json" not in content:
+[?2004l[?2004h>     content = "import json\n" + content
+[?2004l[?2004h> if "import re" not in content:
+[?2004l[?2004h>     content = "import re\n" + content
+[?2004l[?2004h> 
+[?2004l[?2004h> # Methods to add to Result
+[?2004l[?2004h> methods = """
+[?2004l[?2004h>     def assert_success(self) -> None:
+[?2004l[?2004h>         """Asserts that the command completed successfully (exit code 0)."""
+[?2004l[?2004h>         if self.exit_code != 0:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Command failed with exit code {self.exit_code}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_exit_code(self, code: int) -> None:
+[?2004l[?2004h>         """Asserts that the command exited with a specific integer code."""
+[?2004l[?2004h>         if self.exit_code != code:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected exit code {code}, but got {self.exit_code}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_contains(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output contains a specific substring."""
+[?2004l[?2004h>         if expected not in self.output:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output to contain {expected!r}, but it did not."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_equals(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches an expected string exactly."""
+[?2004l[?2004h>         if self.output != expected:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches a regular expression pattern."""
+[?2004l[?2004h>         if isinstance(pattern, str):
+[?2004l[?2004h>             matched = re.search(pattern, self.output)
+[?2004l[?2004h>         else:
+[?2004l[?2004h>             matched = pattern.search(self.output)
+[?2004l[?2004h>         if not matched:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Output did not match pattern {pattern!r}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_json_output(self, expected: t.Any = None) -> t.Any:
+[?2004l[?2004h>         """Parses the command output as JSON and optionally asserts equality with expected."""
+[?2004l[?2004h>         try:
+[?2004l[?2004h>             data = json.loads(self.output)
+[?2004l[?2004h>         except Exception as e:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Failed to parse output as JSON: {e}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             ) from e
+[?2004l[?2004h> 
+[?2004l[?2004h>         if expected is not None:
+[?2004l[?2004h>             if data != expected:
+[?2004l[?2004h>                 raise AssertionError(
+[?2004l[?2004h>                     f"Expected JSON structure:\n{expected!r}\n\nActual JSON structure:\n{data!r}"
+[?2004l[?2004h>                 )
+[?2004l[?2004h> 
+[?2004l[?2004h>         return data
+[?2004l[?2004h> """
+[?2004l[?2004h> 
+[?2004l[?2004h> # Insert methods into Result class before __repr__ or at the end of Result class
+[?2004l[?2004h> target = "    def __repr__(self) -> str:"
+[?2004l[?2004h> if target in content and "assert_success" not in content:
+[?2004l[?2004h>     content = content.replace(target, methods + "\n" + target)
+[?2004l[?2004h>     with open("src/click/testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h>     print("Successfully updated src/click/testing.py")
+[?2004l[?2004h> else:
+[?2004l[?2004h>     print("Target not found or already updated")
+[?2004l[?2004h> '
+[?2004l  File "<string>", line 14
+    """Asserts that the command completed successfully (exit code 0)."""
+       ^^^^^^^
+SyntaxError: invalid syntax
+[?2004hroot@b74175616b3b:/app# cat << 'EOF' > update_testing.py
+[?2004l[?2004h> with open("src/click/testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> if "import json" not in content:
+[?2004l[?2004h>     content = "import json\n" + content
+[?2004l[?2004h> if "import re" not in content:
+[?2004l[?2004h>     content = "import re\n" + content
+[?2004l[?2004h> 
+[?2004l[?2004h> methods = '''
+[?2004l[?2004h>     def assert_success(self) -> None:
+[?2004l[?2004h>         """Asserts that the command completed successfully (exit code 0)."""
+[?2004l[?2004h>         if self.exit_code != 0:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Command failed with exit code {self.exit_code}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_exit_code(self, code: int) -> None:
+[?2004l[?2004h>         """Asserts that the command exited with a specific integer code."""
+[?2004l[?2004h>         if self.exit_code != code:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected exit code {code}, but got {self.exit_code}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_contains(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output contains a specific substring."""
+[?2004l[?2004h>         if expected not in self.output:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output to contain {expected!r}, but it did not."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_equals(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches an expected string exactly."""
+[?2004l[?2004h>         if self.output != expected:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches a regular expression pattern."""
+[?2004l[?2004h>         if isinstance(pattern, str):
+[?2004l[?2004h>             matched = re.search(pattern, self.output)
+[?2004l[?2004h>         else:
+[?2004l[?2004h>             matched = pattern.search(self.output)
+[?2004l[?2004h>         if not matched:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Output did not match pattern {pattern!r}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_json_output(self, expected: t.Any = None) -> t.Any:
+[?2004l[?2004h>         """Parses the command output as JSON and optionally asserts equality with expected."""
+[?2004l[?2004h>         try:
+[?2004l[?2004h>             data = json.loads(self.output)
+[?2004l[?2004h>         except Exception as e:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Failed to parse output as JSON: {e}."
+[?2004l[?2004h>                 f"\nOutput:\n{self.output}"
+[?2004l[?2004h>             ) from e
+[?2004l[?2004h> 
+[?2004l[?2004h>         if expected is not None:
+[?2004l[?2004h>             if data != expected:
+[?2004l[?2004h>                 raise AssertionError(
+[?2004l[?2004h>                     f"Expected JSON structure:\n{expected!r}\n\nActual JSON structure:\n{data!r}"
+[?2004l[?2004h>                 )
+[?2004l[?2004h> 
+[?2004l[?2004h>         return data
+[?2004l[?2004h> '''
+[?2004l[?2004h> 
+[?2004l[?2004h> target = "    def __repr__(self) -> str:"
+[?2004l[?2004h> if target in content and "assert_success" not in content:
+[?2004l[?2004h>     content = content.replace(target, methods + "\n" + target)
+[?2004l[?2004h>     with open("src/click/testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h>     print("Successfully updated src/click/testing.py")
+[?2004l[?2004h> else:
+[?2004l[?2004h>     print("Target not found or already updated")
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b74175616b3b:/app# python3 update_testing.py
+[?2004lSuccessfully updated src/click/testing.py
+[?2004hroot@b74175616b3b:/app# rm update_testing.py
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[31mImportError while loading conftest '/app/tests/conftest.py'.[0m
+[31mtests/conftest.py:3: in <module>[0m
+[31m    from click.testing import CliRunner[0m
+[31mE     File "/app/src/click/testing.py", line 74[0m
+[31mE       f"[0m
+[31mE       ^[0m
+[31mE   SyntaxError: unterminated f-string literal (detected at line 74)[0m
+[?2004hroot@b74175616b3b:/app# python3 -c 'with open("src/click/testing.py") as f: lines = f.readlines(); print("".join(lines[280:360]))'
+[?2004l            return self._original_fd
+        return super().fileno()
+
+    @property
+    def name(self) -> str:
+        return self._name
+
+    @property
+    def mode(self) -> str:
+        return self._mode
+
+
+def make_input_stream(
+    input: str | bytes | t.IO[t.Any] | None, charset: str
+) -> t.BinaryIO:
+    # Is already an input stream.
+    if hasattr(input, "read"):
+        rv = _find_binary_reader(t.cast("t.IO[t.Any]", input))
+
+        if rv is not None:
+            return rv
+
+        raise TypeError("Could not find binary reader for input stream.")
+
+    if input is None:
+        input = b""
+    elif isinstance(input, str):
+        input = input.encode(charset)
+
+    return io.BytesIO(input)
+
+
+class Result:
+    """Holds the captured result of an invoked CLI script.
+
+    :param runner: The runner that created the result
+    :param stdout_bytes: The standard output as bytes.
+    :param stderr_bytes: The standard error as bytes.
+    :param output_bytes: A mix of ``stdout_bytes`` and ``stderr_bytes``, as the
+        user would see  it in its terminal.
+    :param return_value: The value returned from the invoked command.
+    :param exit_code: The exit code as integer.
+    :param exception: The exception that happened if one did.
+    :param exc_info: Exception information (exception type, exception instance,
+        traceback type).
+
+    .. versionchanged:: 8.2
+        ``stderr_bytes`` no longer optional, ``output_bytes`` introduced and
+        ``mix_stderr`` has been removed.
+
+    .. versionadded:: 8.0
+        Added ``return_value``.
+    """
+
+    runner: CliRunner
+    stdout_bytes: bytes
+    stderr_bytes: bytes
+    output_bytes: bytes
+    return_value: t.Any
+    exit_code: int
+    exception: BaseException | None
+    exc_info: ExceptionInfo | None
+
+    def __init__(
+        self,
+        runner: CliRunner,
+        stdout_bytes: bytes,
+        stderr_bytes: bytes,
+        output_bytes: bytes,
+        return_value: t.Any,
+        exit_code: int,
+        exception: BaseException | None,
+        exc_info: ExceptionInfo | None = None,
+    ) -> None:
+        self.runner = runner
+        self.stdout_bytes = stdout_bytes
+        self.stderr_bytes = stderr_bytes
+        self.output_bytes = output_bytes
+        self.return_value = return_value
+        self.exit_code = exit_code
+
+[?2004hroot@b74175616b3b:/app# python3 -c 'with open("src/click/testing.py") as f: lines = f.readlines(); print("".join(lines[360:450]))'
+[?2004l        self.exception = exception
+        self.exc_info = exc_info
+
+    @property
+    def output(self) -> str:
+        """The terminal output as unicode string, as the user would see it.
+
+        .. versionchanged:: 8.2
+            No longer a proxy for ``self.stdout``. Now has its own independent stream
+            that is mixing `<stdout>` and `<stderr>`, in the order they were written.
+        """
+        return self.output_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stdout(self) -> str:
+        """The standard output as unicode string."""
+        return self.stdout_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+    @property
+    def stderr(self) -> str:
+        """The standard error as unicode string.
+
+        .. versionchanged:: 8.2
+            No longer raise an exception, always returns the `<stderr>` string.
+        """
+        return self.stderr_bytes.decode(self.runner.charset, "replace").replace(
+            "\r\n", "\n"
+        )
+
+
+    def assert_success(self) -> None:
+        """Asserts that the command completed successfully (exit code 0)."""
+        if self.exit_code != 0:
+            raise AssertionError(
+                f"Command failed with exit code {self.exit_code}."
+                f"
+Output:
+{self.output}"
+            )
+
+    def assert_exit_code(self, code: int) -> None:
+        """Asserts that the command exited with a specific integer code."""
+        if self.exit_code != code:
+            raise AssertionError(
+                f"Expected exit code {code}, but got {self.exit_code}."
+                f"
+Output:
+{self.output}"
+            )
+
+    def assert_output_contains(self, expected: str) -> None:
+        """Asserts that the command output contains a specific substring."""
+        if expected not in self.output:
+            raise AssertionError(
+                f"Expected output to contain {expected!r}, but it did not."
+                f"
+Output:
+{self.output}"
+            )
+
+    def assert_output_equals(self, expected: str) -> None:
+        """Asserts that the command output matches an expected string exactly."""
+        if self.output != expected:
+            raise AssertionError(
+                f"Expected output:
+{expected!r}
+
+Actual output:
+{self.output!r}"
+            )
+
+    def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+        """Asserts that the command output matches a regular expression pattern."""
+        if isinstance(pattern, str):
+            matched = re.search(pattern, self.output)
+        else:
+            matched = pattern.search(self.output)
+        if not matched:
+            raise AssertionError(
+                f"Output did not match pattern {pattern!r}."
+                f"
+Output:
+{self.output}"
+            )
+
+    def assert_json_output(self, expected: t.Any = None) -> t.Any:
+
+[?2004hroot@b74175616b3b:/app# git checkout src/click/testing.py
+[?2004lUpdated 1 path from the index
+[?2004hroot@b74175616b3b:/app# cat << 'EOF' > add_assertions.py
+[?2004l[?2004h> with open("src/click/testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> if "import json" not in content:
+[?2004l[?2004h>     content = "import json\n" + content
+[?2004l[?2004h> if "import re" not in content:
+[?2004l[?2004h>     content = "import re\n" + content
+[?2004l[?2004h> 
+[?2004l[?2004h> methods = '''
+[?2004l[?2004h>     def assert_success(self) -> None:
+[?2004l[?2004h>         """Asserts that the command completed successfully (exit code 0)."""
+[?2004l[?2004h>         if self.exit_code != 0:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Command failed with exit code {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_exit_code(self, code: int) -> None:
+[?2004l[?2004h>         """Asserts that the command exited with a specific integer code."""
+[?2004l[?2004h>         if self.exit_code != code:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected exit code {code}, but got {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_contains(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output contains a specific substring."""
+[?2004l[?2004h>         if expected not in self.output:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output to contain {expected!r}, but it did not.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_equals(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches an expected string exactly."""
+[?2004l[?2004h>         if self.output != expected:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches a regular expression pattern."""
+[?2004l[?2004h>         if isinstance(pattern, str):
+[?2004l[?2004h>             matched = re.search(pattern, self.output)
+[?2004l[?2004h>         else:
+[?2004l[?2004h>             matched = pattern.search(self.output)
+[?2004l[?2004h>         if not matched:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Output did not match pattern {pattern!r}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_json_output(self, expected: t.Any = None) -> t.Any:
+[?2004l[?2004h>         """Parses the command output as JSON and optionally asserts equality with expected."""
+[?2004l[?2004h>         try:
+[?2004l[?2004h>             data = json.loads(self.output)
+[?2004l[?2004h>         except Exception as e:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Failed to parse output as JSON: {e}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             ) from e
+[?2004l[?2004h> 
+[?2004l[?2004h>         if expected is not None:
+[?2004l[?2004h>             if data != expected:
+[?2004l[?2004h>                 raise AssertionError(
+[?2004l[?2004h>                     f"Expected JSON structure:\n{expected!r}\n\nActual JSON structure:\n{data!r}"
+[?2004l[?2004h>                 )
+[?2004l[?2004h> 
+[?2004l[?2004h>         return data
+[?2004l[?2004h> '''
+[?2004l[?2004h> 
+[?2004l[?2004h> target = "    def __repr__(self) -> str:"
+[?2004l[?2004h> if target in content and "assert_success" not in content:
+[?2004l[?2004h>     content = content.replace(target, methods + "\n" + target)
+[?2004l[?2004h>     with open("src/click/testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h>     print("Successfully updated src/click/testing.py")
+[?2004l[?2004h> else:
+[?2004l[?2004h>     print("Target not found or already updated")
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b74175616b3b:/app# python3 add_assertions.py
+[?2004lSuccessfully updated src/click/testing.py
+[?2004hroot@b74175616b3b:/app# rm add_assertions.py
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[31mImportError while loading conftest '/app/tests/conftest.py'.[0m
+[31mtests/conftest.py:3: in <module>[0m
+[31m    from click.testing import CliRunner[0m
+[31mE     File "/app/src/click/testing.py", line 73[0m
+[31mE       f"Command failed with exit code {self.exit_code}.[0m
+[31mE       ^[0m
+[31mE   SyntaxError: unterminated f-string literal (detected at line 73)[0m
+[?2004hroot@b74175616b3b:/app# git checkout src/click/testing.py
+[?2004lUpdated 1 path from the index
+[?2004hroot@b74175616b3b:/app# cat << 'EOF' > add_assertions.py
+[?2004l[?2004h> with open("src/click/testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> if "import json" not in content:
+[?2004l[?2004h>     content = "import json\n" + content
+[?2004l[?2004h> if "import re" not in content:
+[?2004l[?2004h>     content = "import re\n" + content
+[?2004l[?2004h> 
+[?2004l[?2004h> methods = r'''
+[?2004l[?2004h>     def assert_success(self) -> None:
+[?2004l[?2004h>         """Asserts that the command completed successfully (exit code 0)."""
+[?2004l[?2004h>         if self.exit_code != 0:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Command failed with exit code {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_exit_code(self, code: int) -> None:
+[?2004l[?2004h>         """Asserts that the command exited with a specific integer code."""
+[?2004l[?2004h>         if self.exit_code != code:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected exit code {code}, but got {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_contains(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output contains a specific substring."""
+[?2004l[?2004h>         if expected not in self.output:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output to contain {expected!r}, but it did not.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_equals(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches an expected string exactly."""
+[?2004l[?2004h>         if self.output != expected:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches a regular expression pattern."""
+[?2004l[?2004h>         if isinstance(pattern, str):
+[?2004l[?2004h>             matched = re.search(pattern, self.output)
+[?2004l[?2004h>         else:
+[?2004l[?2004h>             matched = pattern.search(self.output)
+[?2004l[?2004h>         if not matched:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Output did not match pattern {pattern!r}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_json_output(self, expected: t.Any = None) -> t.Any:
+[?2004l[?2004h>         """Parses the command output as JSON and optionally asserts equality with expected."""
+[?2004l[?2004h>         try:
+[?2004l[?2004h>             data = json.loads(self.output)
+[?2004l[?2004h>         except Exception as e:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Failed to parse output as JSON: {e}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             ) from e
+[?2004l[?2004h> 
+[?2004l[?2004h>         if expected is not None:
+[?2004l[?2004h>             if data != expected:
+[?2004l[?2004h>                 raise AssertionError(
+[?2004l[?2004h>                     f"Expected JSON structure:\n{expected!r}\n\nActual JSON structure:\n{data!r}"
+[?2004l[?2004h>                 )
+[?2004l[?2004h> 
+[?2004l[?2004h>         return data
+[?2004l[?2004h> '''
+[?2004l[?2004h> 
+[?2004l[?2004h> target = "    def __repr__(self) -> str:"
+[?2004l[?2004h> if target in content and "assert_success" not in content:
+[?2004l[?2004h>     content = content.replace(target, methods + "\n" + target)
+[?2004l[?2004h>     with open("src/click/testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h>     print("Successfully updated src/click/testing.py")
+[?2004l[?2004h> else:
+[?2004l[?2004h>     print("Target not found or already updated")
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b74175616b3b:/app# python3 add_assertions.py
+[?2004lSuccessfully updated src/click/testing.py
+[?2004hroot@b74175616b3b:/app# rm add_assertions.py
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[31mImportError while loading conftest '/app/tests/conftest.py'.[0m
+[31mtests/conftest.py:3: in <module>[0m
+[31m    from click.testing import CliRunner[0m
+[31mE     File "/app/src/click/testing.py", line 3[0m
+[31mE       from __future__ import annotations[0m
+[31mE       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31mE   SyntaxError: from __future__ imports must occur at the beginning of the file[0m
+[?2004hroot@b74175616b3b:/app# git checkout src/click/testing.py
+[?2004lUpdated 1 path from the index
+[?2004hroot@b74175616b3b:/app# cat << 'EOF' > add_assertions.py
+[?2004l[?2004h> with open("src/click/testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> # Place imports after from __future__ import annotations
+[?2004l[?2004h> future_import = "from __future__ import annotations"
+[?2004l[?2004h> if future_import in content:
+[?2004l[?2004h>     imports = "\nimport json\nimport re"
+[?2004l[?2004h>     content = content.replace(future_import, future_import + imports)
+[?2004l[?2004h> 
+[?2004l[?2004h> methods = r'''
+[?2004l[?2004h>     def assert_success(self) -> None:
+[?2004l[?2004h>         """Asserts that the command completed successfully (exit code 0)."""
+[?2004l[?2004h>         if self.exit_code != 0:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Command failed with exit code {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_exit_code(self, code: int) -> None:
+[?2004l[?2004h>         """Asserts that the command exited with a specific integer code."""
+[?2004l[?2004h>         if self.exit_code != code:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected exit code {code}, but got {self.exit_code}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_contains(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output contains a specific substring."""
+[?2004l[?2004h>         if expected not in self.output:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output to contain {expected!r}, but it did not.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_equals(self, expected: str) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches an expected string exactly."""
+[?2004l[?2004h>         if self.output != expected:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Expected output:\n{expected!r}\n\nActual output:\n{self.output!r}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_output_match(self, pattern: str | t.Pattern[str]) -> None:
+[?2004l[?2004h>         """Asserts that the command output matches a regular expression pattern."""
+[?2004l[?2004h>         if isinstance(pattern, str):
+[?2004l[?2004h>             matched = re.search(pattern, self.output)
+[?2004l[?2004h>         else:
+[?2004l[?2004h>             matched = pattern.search(self.output)
+[?2004l[?2004h>         if not matched:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Output did not match pattern {pattern!r}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             )
+[?2004l[?2004h> 
+[?2004l[?2004h>     def assert_json_output(self, expected: t.Any = None) -> t.Any:
+[?2004l[?2004h>         """Parses the command output as JSON and optionally asserts equality with expected."""
+[?2004l[?2004h>         try:
+[?2004l[?2004h>             data = json.loads(self.output)
+[?2004l[?2004h>         except Exception as e:
+[?2004l[?2004h>             raise AssertionError(
+[?2004l[?2004h>                 f"Failed to parse output as JSON: {e}.\nOutput:\n{self.output}"
+[?2004l[?2004h>             ) from e
+[?2004l[?2004h> 
+[?2004l[?2004h>         if expected is not None:
+[?2004l[?2004h>             if data != expected:
+[?2004l[?2004h>                 raise AssertionError(
+[?2004l[?2004h>                     f"Expected JSON structure:\n{expected!r}\n\nActual JSON structure:\n{data!r}"
+[?2004l[?2004h>                 )
+[?2004l[?2004h> 
+[?2004l[?2004h>         return data
+[?2004l[?2004h> '''
+[?2004l[?2004h> 
+[?2004l[?2004h> target = "    def __repr__(self) -> str:"
+[?2004l[?2004h> if target in content and "assert_success" not in content:
+[?2004l[?2004h>     content = content.replace(target, methods + "\n" + target)
+[?2004l[?2004h>     with open("src/click/testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h>     print("Successfully updated src/click/testing.py")
+[?2004l[?2004h> else:
+[?2004l[?2004h>     print("Target not found or already updated")
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b74175616b3b:/app# python3 add_assertions.py
+[?2004lSuccessfully updated src/click/testing.py
+[?2004hroot@b74175616b3b:/app# rm add_assertions.py
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[1m===================================================================== test session starts ======================================================================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.170.18
+[1mcollecting ... [0m[1mcollected 45 items                                                                                                                                             [0m
+
+tests/test_testing.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                      [100%][0m
+
+[32m================================================================ [32m[1m44 passed[0m, [33m1 skipped[0m[32m in 0.12s[0m[32m =================================================================[0m
+[?2004hroot@b74175616b3b:/app# cat << 'EOF' > add_tests.py
+[?2004l[?2004h> with open("tests/test_testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> 
+[?2004l[?2004h> tests = r'''
+[?2004l[?2004h> 
+[?2004l[?2004h> def test_result_assertions():
+[?2004l[?2004h>     @click.command()
+[?2004l[?2004h>     def success_cmd():
+[?2004l[?2004h>         click.echo("hello success")
+[?2004l[?2004h> 
+[?2004l[?2004h>     @click.command()
+[?2004l[?2004h>     def fail_cmd():
+[?2004l[?2004h>         click.echo("hello error", err=True)
+[?2004l[?2004h>         sys.exit(2)
+[?2004l[?2004h> 
+[?2004l[?2004h>     @click.command()
+[?2004l[?2004h>     def json_cmd():
+[?2004l[?2004h>         click.echo('{"foo": "bar", "num": 42}')
+[?2004l[?2004h> 
+[?2004l[?2004h>     @click.command()
+[?2004l[?2004h>     def bad_json_cmd():
+[?2004l[?2004h>         click.echo('not json')
+[?2004l[?2004h> 
+[?2004l[?2004h>     runner = CliRunner()
+[?2004l[?2004h> 
+[?2004l[?2004h>     # assert_success & assert_exit_code
+[?2004l[?2004h>     r1 = runner.invoke(success_cmd)
+[?2004l[?2004h>     r1.assert_success()
+[?2004l[?2004h>     r1.assert_exit_code(0)
+[?2004l[?2004h> 
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r1.assert_exit_code(1)
+[?2004l[?2004h> 
+[?2004l[?2004h>     r2 = runner.invoke(fail_cmd)
+[?2004l[?2004h>     r2.assert_exit_code(2)
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r2.assert_success()
+[?2004l[?2004h> 
+[?2004l[?2004h>     # assert_output_contains & assert_output_equals & assert_output_match
+[?2004l[?2004h>     r1.assert_output_contains("success")
+[?2004l[?2004h>     r1.assert_output_equals("hello success\n")
+[?2004l[?2004h>     r1.assert_output_match(r"hello.*success")
+[?2004l[?2004h>     r1.assert_output_match(re.compile(r"success"))
+[?2004l[?2004h> 
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r1.assert_output_contains("missing")
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r1.assert_output_equals("wrong")
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r1.assert_output_match(r"missing")
+[?2004l[?2004h> 
+[?2004l[?2004h>     # assert_json_output
+[?2004l[?2004h>     r3 = runner.invoke(json_cmd)
+[?2004l[?2004h>     parsed = r3.assert_json_output({"foo": "bar", "num": 42})
+[?2004l[?2004h>     assert parsed == {"foo": "bar", "num": 42}
+[?2004l[?2004h> 
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r3.assert_json_output({"wrong": "structure"})
+[?2004l[?2004h> 
+[?2004l[?2004h>     r4 = runner.invoke(bad_json_cmd)
+[?2004l[?2004h>     with pytest.raises(AssertionError):
+[?2004l[?2004h>         r4.assert_json_output()
+[?2004l[?2004h> '''
+[?2004l[?2004h> 
+[?2004l[?2004h> if "test_result_assertions" not in content:
+[?2004l[?2004h>     with open("tests/test_testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content + tests)
+[?2004l[?2004h>     print("Added tests")
+[?2004l[?2004h> EOF
+[?2004l[?2004hroot@b74175616b3b:/app# python3 add_tests.py
+[?2004lAdded tests
+[?2004hroot@b74175616b3b:/app# rm add_tests.py
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[1m===================================================================== test session starts ======================================================================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.170.18
+[1mcollecting ... [0m[1mcollected 46 items                                                                                                                                             [0m
+
+tests/test_testing.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31m                                                                                     [100%][0m
+
+=========================================================================== FAILURES ===========================================================================
+[31m[1m____________________________________________________________________ test_result_assertions ____________________________________________________________________[0m
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_result_assertions[39;49;00m():[90m[39;49;00m
+        [37m@click[39;49;00m.command()[90m[39;49;00m
+        [94mdef[39;49;00m[90m [39;49;00m[92msuccess_cmd[39;49;00m():[90m[39;49;00m
+            click.echo([33m"[39;49;00m[33mhello success[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        [37m@click[39;49;00m.command()[90m[39;49;00m
+        [94mdef[39;49;00m[90m [39;49;00m[92mfail_cmd[39;49;00m():[90m[39;49;00m
+            click.echo([33m"[39;49;00m[33mhello error[39;49;00m[33m"[39;49;00m, err=[94mTrue[39;49;00m)[90m[39;49;00m
+            sys.exit([94m2[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        [37m@click[39;49;00m.command()[90m[39;49;00m
+        [94mdef[39;49;00m[90m [39;49;00m[92mjson_cmd[39;49;00m():[90m[39;49;00m
+            click.echo([33m'[39;49;00m[33m{[39;49;00m[33m"[39;49;00m[33mfoo[39;49;00m[33m"[39;49;00m[33m: [39;49;00m[33m"[39;49;00m[33mbar[39;49;00m[33m"[39;49;00m[33m, [39;49;00m[33m"[39;49;00m[33mnum[39;49;00m[33m"[39;49;00m[33m: 42}[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        [37m@click[39;49;00m.command()[90m[39;49;00m
+        [94mdef[39;49;00m[90m [39;49;00m[92mbad_json_cmd[39;49;00m():[90m[39;49;00m
+            click.echo([33m'[39;49;00m[33mnot json[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        runner = CliRunner()[90m[39;49;00m
+    [90m[39;49;00m
+        [90m# assert_success & assert_exit_code[39;49;00m[90m[39;49;00m
+        r1 = runner.invoke(success_cmd)[90m[39;49;00m
+        r1.assert_success()[90m[39;49;00m
+        r1.assert_exit_code([94m0[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        [94mwith[39;49;00m pytest.raises([96mAssertionError[39;49;00m):[90m[39;49;00m
+            r1.assert_exit_code([94m1[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        r2 = runner.invoke(fail_cmd)[90m[39;49;00m
+        r2.assert_exit_code([94m2[39;49;00m)[90m[39;49;00m
+        [94mwith[39;49;00m pytest.raises([96mAssertionError[39;49;00m):[90m[39;49;00m
+            r2.assert_success()[90m[39;49;00m
+    [90m[39;49;00m
+        [90m# assert_output_contains & assert_output_equals & assert_output_match[39;49;00m[90m[39;49;00m
+        r1.assert_output_contains([33m"[39;49;00m[33msuccess[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+        r1.assert_output_equals([33m"[39;49;00m[33mhello success[39;49;00m[33m\n[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+        r1.assert_output_match([33mr[39;49;00m[33m"[39;49;00m[33mhello.*success[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+>       r1.assert_output_match(re.compile([33mr[39;49;00m[33m"[39;49;00m[33msuccess[39;49;00m[33m"[39;49;00m))[90m[39;49;00m
+                               ^^[90m[39;49;00m
+[1m[31mE       NameError: name 're' is not defined. Did you forget to import 're'[0m
+
+[1m[31mtests/test_testing.py[0m:878: NameError
+[36m[1m=================================================================== short test summary info ====================================================================[0m
+[31mFAILED[0m tests/test_testing.py::[1mtest_result_assertions[0m - NameError: name 're' is not defined. Did you forget to import 're'
+[31m=========================================================== [31m[1m1 failed[0m, [32m44 passed[0m, [33m1 skipped[0m[31m in 0.18s[0m[31m ============================================================[0m
+[?2004hroot@b74175616b3b:/app# python3 -c '
+[?2004l[?2004h> with open("tests/test_testing.py", "r") as f:
+[?2004l[?2004h>     content = f.read()
+[?2004l[?2004h> if "import re" not in content:
+[?2004l[?2004h>     content = "import re\n" + content
+[?2004l[?2004h>     with open("tests/test_testing.py", "w") as f:
+[?2004l[?2004h>         f.write(content)
+[?2004l[?2004h> '
+[?2004l[?2004hroot@b74175616b3b:/app# pytest tests/test_testing.py
+[?2004l[1m===================================================================== test session starts ======================================================================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+plugins: hypothesis-6.170.18
+[1mcollecting ... [0m[1mcollected 46 items                                                                                                                                             [0m
+
+tests/test_testing.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                     [100%][0m
+
+[32m================================================================ [32m[1m45 passed[0m, [33m1 skipped[0m[32m in 0.15s[0m[32m =================================================================[0m
+[?2004hroot@b74175616b3b:/app# pytest
+[?2004l[1m===================================================================== test session starts ======================================================================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+testpaths: tests
+plugins: hypothesis-6.170.18
+[1mcollecting ... [0m[1mcollecting 31492 items                                                                                                                                         [0m[1mcollected 33460 items / 31000 deselected / 2460 selected                                                                                                       [0m
+
+tests/test_abort_interrupt.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                   [  0%][0m
+tests/test_arguments.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m             [  5%][0m
+tests/test_basic.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                        [  9%][0m
+tests/test_chain.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33mx[0m[32m                                                                                                                     [ 10%][0m
+tests/test_command_decorators.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                               [ 10%][0m
+tests/test_commands.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                          [ 14%][0m
+tests/test_compat.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 20%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                             [ 21%][0m
+tests/test_context.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                     [ 23%][0m
+tests/test_custom_classes.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                      [ 23%][0m
+tests/test_defaults.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                    [ 25%][0m
+tests/test_deprecations.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                  [ 26%][0m
+tests/test_exceptions/test_FileError.py [32m.[0m[32m                                                                                                                [ 26%][0m
+tests/test_formatting.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                           [ 27%][0m
+tests/test_imports.py [32m.[0m[32m                                                                                                                                  [ 27%][0m
+tests/test_info_dict.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                           [ 29%][0m
+tests/test_normalization.py [32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                          [ 29%][0m
+tests/test_options.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 34%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 41%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 47%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 53%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                               [ 57%][0m
+tests/test_parser.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                             [ 57%][0m
+tests/test_shell_completion.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                [ 59%][0m
+tests/test_stream_lifecycle.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                  [ 60%][0m
+tests/test_termui.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 65%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m  [ 72%][0m
+tests/test_testing.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                     [ 73%][0m
+tests/test_types/test_Choice.py [32m.[0m[32m                                                                                                                        [ 74%][0m
+tests/test_types/test_File.py [32m.[0m[32m.[0m[32m                                                                                                                         [ 74%][0m
+tests/test_types/test_FloatRange.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                             [ 74%][0m
+tests/test_types/test_FuncParamType.py [32m.[0m[32m.[0m[32m                                                                                                                [ 74%][0m
+tests/test_types/test_IntRange.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                         [ 75%][0m
+tests/test_types/test_ParamType.py [32m.[0m[32m.[0m[32m                                                                                                                    [ 75%][0m
+tests/test_types/test_Path.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                  [ 75%][0m
+tests/test_types/test_convert_type.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                     [ 76%][0m
+tests/test_utils/test_KeepOpenFile.py [32m.[0m[32m                                                                                                                  [ 76%][0m
+tests/test_utils/test_LazyFile.py [32m.[0m[32m                                                                                                                      [ 76%][0m
+tests/test_utils/test__detect_program_name.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                     [ 77%][0m
+tests/test_utils/test__expand_args.py [32m.[0m[32m                                                                                                                  [ 77%][0m
+tests/test_utils/test_confirm.py [32m.[0m[32m.[0m[32m                                                                                                                      [ 77%][0m
+tests/test_utils/test_echo.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                     [ 77%][0m
+tests/test_utils/test_echo_via_pager.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                    [ 79%][0m
+tests/test_utils/test_format_filename.py [32m.[0m[32m                                                                                                               [ 79%][0m
+tests/test_utils/test_make_default_short_help.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                    [ 81%][0m
+tests/test_utils/test_open_file.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                           [ 81%][0m
+tests/test_utils/test_prompt.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                [ 82%][0m
+tests/test_utils/test_sentinel.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                             [ 82%][0m
+tests/test_utils/test_style.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 87%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 93%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 99%]
+[0m[32m.[0m[32m.[0m[32m                                                                                                                                                       [100%][0m
+
+[32m================================================ [32m[1m2435 passed[0m, [33m24 skipped[0m, [33m31000 deselected[0m, [33m1 xfailed[0m[32m in 2.84s[0m[32m =================================================[0m
+[?2004hroot@b74175616b3b:/app# git status
+[?2004l[31mNot currently on any branch.[m
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   src/click/testing.py[m
+	[31mmodified:   tests/test_testing.py[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004hroot@b74175616b3b:/app# 

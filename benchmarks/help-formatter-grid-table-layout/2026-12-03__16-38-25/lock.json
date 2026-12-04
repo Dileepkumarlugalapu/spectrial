@@ -1,0 +1,67 @@
+{
+    "schema_version": 3,
+    "created_at": "2026-12-03T11:08:28.614468Z",
+    "harbor": {
+        "version": "0.25.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 4,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "VerifierOutputParseError",
+            "ApiUsageLimitError",
+            "VerifierTimeoutError",
+            "UnsupportedModelParametersError",
+            "RewardFileNotFoundError",
+            "ModelNotFoundError",
+            "AgentSafetyRefusalError",
+            "AgentTimeoutError",
+            "AgentAuthenticationError",
+            "RewardFileEmptyError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "help-formatter-grid-table-layout",
+                "type": "local",
+                "digest": "sha256:4dee6b0e3f41c4d349f953d1fbb9182b42110623d3648a4da767b3f4b21615ab",
+                "path": "tasks_portfolio/help-formatter-grid-table-layout"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "terminus-2",
+                "model_name": "gemini/gemini-3.5-flash-lite",
+                "skip_model_parsing": false,
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "stream": false,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        }
+    ]
+}

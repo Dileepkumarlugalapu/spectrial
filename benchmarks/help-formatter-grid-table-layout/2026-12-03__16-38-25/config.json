@@ -1,0 +1,15 @@
+{
+    "job_name": "2026-12-03__16-38-25",
+    "jobs_dir": "benchmarks/help-formatter-grid-table-layout",
+    "agents": [
+        {
+            "name": "terminus-2",
+            "model_name": "gemini/gemini-3.5-flash-lite"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/help-formatter-grid-table-layout"
+        }
+    ]
+}

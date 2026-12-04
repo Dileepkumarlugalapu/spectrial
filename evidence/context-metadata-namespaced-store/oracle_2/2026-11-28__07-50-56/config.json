@@ -1,8 +1,0 @@
-{
-    "jobs_dir": "evidence/context-metadata-namespaced-store/oracle_2",
-    "tasks": [
-        {
-            "path": "tasks_portfolio/context-metadata-namespaced-store"
-        }
-    ]
-}

@@ -1,8 +1,0 @@
-{
-    "jobs_dir": "evidence/comprehensive-cli-testing-assertions/oracle_1",
-    "tasks": [
-        {
-            "path": "tasks_portfolio/comprehensive-cli-testing-assertions"
-        }
-    ]
-}

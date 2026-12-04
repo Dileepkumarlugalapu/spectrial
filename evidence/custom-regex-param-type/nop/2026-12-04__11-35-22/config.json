@@ -1,0 +1,14 @@
+{
+    "job_name": "2026-12-04__11-35-22",
+    "jobs_dir": "evidence/custom-regex-param-type/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/custom-regex-param-type"
+        }
+    ]
+}

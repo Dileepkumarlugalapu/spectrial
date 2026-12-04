@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks_portfolio/comprehensive-cli-testing-assertions"
+    },
+    "trial_name": "comprehensive-cli-testing-assert__zmmHjNt",
+    "trials_dir": "benchmarks/comprehensive-cli-testing-assertions/2026-12-03__16-27-58",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "gemini/gemini-3.5-flash-lite"
+    },
+    "job_id": "22f92525-a56a-47dd-bfea-1012e082557a"
+}

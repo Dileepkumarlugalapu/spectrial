@@ -1,0 +1,14 @@
+{
+    "job_name": "2026-12-04__11-34-07",
+    "jobs_dir": "evidence/context-metadata-namespaced-store/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/context-metadata-namespaced-store"
+        }
+    ]
+}

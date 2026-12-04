@@ -1,0 +1,15 @@
+{
+    "job_name": "2026-12-03__16-27-58",
+    "jobs_dir": "benchmarks/comprehensive-cli-testing-assertions",
+    "agents": [
+        {
+            "name": "terminus-2",
+            "model_name": "gemini/gemini-3.5-flash-lite"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/comprehensive-cli-testing-assertions"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "job_name": "2026-12-04__11-36-29",
+    "jobs_dir": "evidence/help-formatter-grid-table-layout/nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/help-formatter-grid-table-layout"
+        }
+    ]
+}

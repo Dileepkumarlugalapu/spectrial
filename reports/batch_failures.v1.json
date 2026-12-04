@@ -7,7 +7,7 @@
   {
     "slug": "streamlined-atomic-file-utils",
     "failure_class": "SYNTHESIS_FAILURE",
-    "reason": "Failed to synthesize passing patch after 4 attempts:\n\nImportError while loading conftest '/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/tests/conftest.py'.\n/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/tests/conftest.py:3: in <module>\n    from click.testing import CliRunner\n/var/folders/6t/0n996kpd08ndtpbl51d616dw0000gn/T/tmpes70drq2/click/src/click/__init"
+    "reason": "Failed to synthesize passing patch after 4 attempts:\n\nImportError while loading conftest '<TMP_WORK>/click/tests/conftest.py'.\n<TMP_WORK>/click/tests/conftest.py:3: in <module>\n    from click.testing import CliRunner\n<TMP_WORK>/click/src/click/__init"
   },
   {
     "slug": "shell-completion-candidate-descriptions",

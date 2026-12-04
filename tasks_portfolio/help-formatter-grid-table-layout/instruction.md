@@ -14,6 +14,7 @@ Extend `HelpFormatter` to support structured tabular data rendering via a new me
 * **`rows`**: An iterable of sequences (lists or tuples), where each sequence represents a row of cells.
 * **`col_max`** (optional): An integer or list of integers defining maximum constraints or overrides for column widths.
 * **`col_spacing`** (optional): An integer specifying the number of spaces between adjacent columns (defaults to a standard padding appropriate for terminal help output).
+* **`header`** (optional, `bool = False`): When `True`, treats the first row as a header row and renders a `-` divider line below it.
 
 #### Behavior & Layout Rules
 * **Header Support**: If a header row is supplied, it must be distinctly rendered (e.g., separated by a divider or distinct formatting) from data rows.

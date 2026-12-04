@@ -199,10 +199,21 @@ def test_failure_classification_handles_provider_model_quality_and_synthesis():
     assert _classify_failure(RuntimeError("Generated tests failed collection")) == "TEST_FAILURE"
 
 
-def test_ensure_clean_checkout_refuses_source_root():
+def test_ensure_clean_checkout_refuses_source_root(tmp_path: Path):
     import pytest
     from spectrial.repo_intel import ensure_clean_checkout
 
     root = Path(__file__).resolve().parent.parent
     with pytest.raises(RuntimeError, match="Refusing to run destructive git clean"):
         ensure_clean_checkout(root)
+
+    # Refuse unowned existing repo without .spectrial_scratch marker
+    unowned = tmp_path / "click"
+    (unowned / ".git").mkdir(parents=True)
+    with pytest.raises(RuntimeError, match="unowned repository"):
+        ensure_clean_checkout(tmp_path)
+
+
+def test_leakage_catches_dunder_secrets_and_diff_headers():
+    assert not check_instruction_leakage("Call __secret_fn to patch.").passed
+    assert not check_instruction_leakage("--- a/src/click/core.py\n+++ b/src/click/core.py").passed

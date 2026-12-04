@@ -10,23 +10,23 @@
     "agent": "nop",
     "reward": 0.0,
     "exceptions": 0,
-    "runtime_sec": 24.55,
-    "result_path": "evidence/context-metadata-namespaced-store/nop/2026-11-28__07-50-08/result.json"
+    "runtime_sec": 28.05,
+    "result_path": "evidence/context-metadata-namespaced-store/nop/2026-12-04__11-34-07/result.json"
   },
   "oracle_runs": [
     {
       "agent": "oracle",
       "reward": 1.0,
       "exceptions": 0,
-      "runtime_sec": 23.11,
-      "result_path": "evidence/context-metadata-namespaced-store/oracle_1/2026-11-28__07-50-33/result.json"
+      "runtime_sec": 23.4,
+      "result_path": "evidence/context-metadata-namespaced-store/oracle_1/2026-12-04__11-34-34/result.json"
     },
     {
       "agent": "oracle",
       "reward": 1.0,
       "exceptions": 0,
-      "runtime_sec": 23.16,
-      "result_path": "evidence/context-metadata-namespaced-store/oracle_2/2026-11-28__07-50-56/result.json"
+      "runtime_sec": 23.68,
+      "result_path": "evidence/context-metadata-namespaced-store/oracle_2/2026-12-04__11-34-58/result.json"
     }
   ],
   "blind_convergence_reward": 1.0,

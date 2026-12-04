@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks_portfolio/help-formatter-grid-table-layout"
+    },
+    "trial_name": "help-formatter-grid-table-layout__cf4BzLe",
+    "trials_dir": "benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "gemini/gemini-3.5-flash-lite"
+    },
+    "job_id": "de37c015-d138-4b89-ad78-488b97000f06"
+}

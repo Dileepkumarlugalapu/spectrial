@@ -144,9 +144,13 @@ def run_diff_scoped_mutations(
                 file_path.write_text(mutated_src, encoding="utf-8")
                 try:
                     proc = subprocess.run(
-                        [sys.executable, "-m", "pytest", "-q", str(target_test)],
+                        [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", str(target_test)],
                         cwd=str(work_repo),
-                        env={**dict(__import__("os").environ), "PYTHONPATH": str(work_repo / "src")},
+                        env={
+                            **dict(__import__("os").environ),
+                            "PYTHONPATH": str(work_repo / "src"),
+                            "PYTHONDONTWRITEBYTECODE": "1",
+                        },
                         capture_output=True,
                         text=True,
                         timeout=30,

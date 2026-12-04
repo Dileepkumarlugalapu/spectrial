@@ -1,0 +1,52 @@
+[
+  {
+    "task_id": "comprehensive-cli-testing-assertions",
+    "agent": "terminus-2",
+    "model": "gemini/gemini-3.5-flash-lite",
+    "reward": 1.0,
+    "n_errors": 0,
+    "n_input_tokens": 496184,
+    "n_output_tokens": 13272,
+    "result_path": "benchmarks/comprehensive-cli-testing-assertions/2026-12-03__16-27-58/result.json"
+  },
+  {
+    "task_id": "context-metadata-namespaced-store",
+    "agent": "terminus-2",
+    "model": "gemini/gemini-3.5-flash-lite",
+    "reward": 1.0,
+    "n_errors": 0,
+    "n_input_tokens": 296119,
+    "n_output_tokens": 8139,
+    "result_path": "benchmarks/context-metadata-namespaced-store/2026-12-04__06-55-42/result.json"
+  },
+  {
+    "task_id": "custom-regex-param-type",
+    "agent": "terminus-2",
+    "model": "gemini/gemini-3.5-flash-lite",
+    "reward": 1.0,
+    "n_errors": 0,
+    "n_input_tokens": 825553,
+    "n_output_tokens": 16996,
+    "result_path": "benchmarks/custom-regex-param-type/2026-12-03__16-32-41/result.json"
+  },
+  {
+    "task_id": "help-formatter-grid-table-layout",
+    "agent": "terminus-2",
+    "model": "gemini/gemini-3.5-flash-lite",
+    "reward": 1.0,
+    "n_errors": 0,
+    "n_input_tokens": 1151006,
+    "n_output_tokens": 24540,
+    "result_path": "benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/result.json"
+  },
+  {
+    "task_id": "subcommand-aliases",
+    "agent": "terminus-2",
+    "model": "gemini/gemini-3.5-flash-lite",
+    "reward": 1.0,
+    "n_errors": 0,
+    "n_input_tokens": 1122000,
+    "n_output_tokens": 18561,
+    "result_path": "benchmarks/subcommand-aliases/2026-12-04__06-49-55/result.json"
+  }
+]

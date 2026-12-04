@@ -6,10 +6,16 @@ import re
 
 from spectrial.models import LeakageReport
 
-_PRIVATE_SYMBOL_RE = re.compile(r"\b_[a-zA-Z][a-zA-Z0-9_]{2,}\b")
+_PRIVATE_SYMBOL_RE = re.compile(r"\b_[a-zA-Z0-9_]{2,}\b")
 _TEST_NAME_RE = re.compile(r"\btest_[a-zA-Z0-9_]+\b")
-_DIFF_MARKER_RE = re.compile(r"^(@@\s+-\d+|diff --git\s)", re.MULTILINE)
+_DIFF_MARKER_RE = re.compile(
+    r"^(@@(?:\s+-\d+|\s*$)|diff --git\s|---\s+[ab]/|\+\+\+\s+[ab]/)",
+    re.MULTILINE,
+)
 _LINE_REF_RE = re.compile(r"\bline\s+\d{2,5}\b", re.IGNORECASE)
+_ALLOWED_DUNDERS = frozenset(
+    {"__init__", "__str__", "__repr__", "__call__", "__enter__", "__exit__", "__len__", "__iter__"}
+)
 
 
 def check_instruction_leakage(
@@ -20,8 +26,7 @@ def check_instruction_leakage(
     violations: list[str] = []
 
     privs = sorted(set(_PRIVATE_SYMBOL_RE.findall(instruction_md)))
-    # Allow standard dunder-like or common CLI flags, flag private python identifiers
-    privs = [p for p in privs if not p.startswith("__")]
+    privs = [p for p in privs if p not in _ALLOWED_DUNDERS]
     if privs:
         violations.append(f"Private identifiers in instruction.md: {privs[:8]}")
 

@@ -1,0 +1,230 @@
+Skipping image OS validation for hb__f8270ec73dbb637b04d1052dd0ec9790: docker inspect returned 1
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - No valid JSON object found
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Unknown Error in LLM interaction: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.5-flash-lite, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10.284583199s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-3.5-flash-lite"
+            },
+            "quotaValue": "250000"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "10s"
+      }
+    ]
+  }
+}
+
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Unknown Error in LLM interaction: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.5-flash-lite, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17.117831879s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.5-flash-lite",
+              "location": "global"
+            },
+            "quotaValue": "250000"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "17s"
+      }
+    ]
+  }
+}
+
+Unknown Error in LLM interaction: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.5-flash-lite, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 7.185289168s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.5-flash-lite",
+              "location": "global"
+            },
+            "quotaValue": "250000"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "7s"
+      }
+    ]
+  }
+}
+
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Trajectory dumped to benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe/agent/trajectory.json
+Collecting main service artifacts

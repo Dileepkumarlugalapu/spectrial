@@ -1,0 +1,9 @@
+{
+    "job_name": "2026-12-04__11-34-34",
+    "jobs_dir": "evidence/context-metadata-namespaced-store/oracle_1",
+    "tasks": [
+        {
+            "path": "tasks_portfolio/context-metadata-namespaced-store"
+        }
+    ]
+}

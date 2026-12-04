@@ -10,23 +10,23 @@
     "agent": "nop",
     "reward": 0.0,
     "exceptions": 0,
-    "runtime_sec": 22.56,
-    "result_path": "evidence/comprehensive-cli-testing-assertions/nop/2026-11-28__07-49-00/result.json"
+    "runtime_sec": 25.04,
+    "result_path": "evidence/comprehensive-cli-testing-assertions/nop/2026-12-04__11-32-51/result.json"
   },
   "oracle_runs": [
     {
       "agent": "oracle",
       "reward": 1.0,
       "exceptions": 0,
-      "runtime_sec": 22.34,
-      "result_path": "evidence/comprehensive-cli-testing-assertions/oracle_1/2026-11-28__07-49-22/result.json"
+      "runtime_sec": 23.95,
+      "result_path": "evidence/comprehensive-cli-testing-assertions/oracle_1/2026-12-04__11-33-16/result.json"
     },
     {
       "agent": "oracle",
       "reward": 1.0,
       "exceptions": 0,
-      "runtime_sec": 21.98,
-      "result_path": "evidence/comprehensive-cli-testing-assertions/oracle_2/2026-11-28__07-49-45/result.json"
+      "runtime_sec": 24.35,
+      "result_path": "evidence/comprehensive-cli-testing-assertions/oracle_2/2026-12-04__11-33-40/result.json"
     }
   ],
   "blind_convergence_reward": 1.0,

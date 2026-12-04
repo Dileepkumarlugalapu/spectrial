@@ -1,0 +1,15 @@
+{
+    "job_name": "2026-12-03__16-32-41",
+    "jobs_dir": "benchmarks/custom-regex-param-type",
+    "agents": [
+        {
+            "name": "terminus-2",
+            "model_name": "gemini/gemini-3.5-flash-lite"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "tasks_portfolio/custom-regex-param-type"
+        }
+    ]
+}

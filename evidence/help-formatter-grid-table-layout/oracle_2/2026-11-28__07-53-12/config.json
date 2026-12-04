@@ -1,9 +1,0 @@
-{
-    "job_name": "2026-11-28__07-53-12",
-    "jobs_dir": "evidence/help-formatter-grid-table-layout/oracle_2",
-    "tasks": [
-        {
-            "path": "tasks_portfolio/help-formatter-grid-table-layout"
-        }
-    ]
-}

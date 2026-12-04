@@ -1,0 +1,8 @@
+{
+    "jobs_dir": "evidence/custom-regex-param-type/oracle_1",
+    "tasks": [
+        {
+            "path": "tasks_portfolio/custom-regex-param-type"
+        }
+    ]
+}

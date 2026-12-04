@@ -1,0 +1,175 @@
+{
+    "id": "f89d4827-511c-4fe8-a251-8a116a1ac7b6",
+    "task_name": "help-formatter-grid-table-layout",
+    "trial_name": "help-formatter-grid-table-layout__cf4BzLe",
+    "trial_uri": "file://./benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25/help-formatter-grid-table-layout__cf4BzLe",
+    "task_id": {
+        "path": "tasks_portfolio/help-formatter-grid-table-layout"
+    },
+    "source": null,
+    "task_checksum": "38b04f8121b9b917ecde4dc55edf39c4c6c99dab3cce65a8c6b7e55c8f81bd39",
+    "config": {
+        "task": {
+            "path": "tasks_portfolio/help-formatter-grid-table-layout",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "help-formatter-grid-table-layout__cf4BzLe",
+        "trials_dir": "benchmarks/help-formatter-grid-table-layout/2026-12-03__16-38-25",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "gemini/gemini-3.5-flash-lite",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "de37c015-d138-4b89-ad78-488b97000f06",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "gemini-3.5-flash-lite",
+            "provider": "gemini"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1151006,
+        "n_cache_tokens": 936064,
+        "n_output_tokens": 24540,
+        "cost_usd": 0.15391451999999997,
+        "model_usage": {
+            "gemini-3.5-flash-lite": {
+                "n_input_tokens": 1151006,
+                "n_cache_tokens": 936064,
+                "n_output_tokens": 24540,
+                "cost_usd": 0.15391451999999997
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 40,
+            "api_request_times_msec": [
+                4895.20788192749,
+                5319.756031036377,
+                6027.590990066528,
+                7136.368274688721,
+                6906.013965606689,
+                9163.514852523804,
+                7382.169961929321,
+                10182.535886764526,
+                8444.080829620361,
+                5198.378086090088,
+                10221.750974655151,
+                4472.382068634033,
+                7867.16890335083,
+                5564.544200897217,
+                2674.3109226226807,
+                2515.536069869995,
+                7479.302167892456,
+                6281.055927276611,
+                4860.886096954346,
+                6675.925016403198,
+                4228.7280559539795,
+                2627.6650428771973,
+                3051.111936569214,
+                14053.847074508667,
+                4220.103740692139,
+                8149.72186088562,
+                4485.224962234497,
+                3975.4109382629395,
+                5361.182928085327,
+                14205.92999458313,
+                3894.177198410034,
+                5427.075147628784,
+                5413.561820983887,
+                6976.919174194336,
+                10428.177833557129,
+                6649.132013320923,
+                7771.142959594727,
+                6405.019998550415,
+                5229.650974273682,
+                6181.853294372559
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-03T11:08:28.642111Z",
+    "finished_at": "2026-12-03T11:15:04.329354Z",
+    "environment_setup": {
+        "started_at": "2026-12-03T11:08:28.760222Z",
+        "finished_at": "2026-12-03T11:08:30.511699Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-03T11:08:30.511783Z",
+        "finished_at": "2026-12-03T11:09:11.156675Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-03T11:09:11.157310Z",
+        "finished_at": "2026-12-03T11:14:48.946515Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-03T11:14:49.186718Z",
+        "finished_at": "2026-12-03T11:14:53.985937Z"
+    },
+    "step_results": null
+}

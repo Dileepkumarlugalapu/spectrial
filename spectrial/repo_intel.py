@@ -19,21 +19,34 @@ def ensure_clean_checkout(
     tag: str = CLICK_TAG,
     expected_commit: str = CLICK_PINNED_COMMIT,
 ) -> Path:
-    """Clone or reset repository to the exact pinned 40-char commit inside a dedicated work dir."""
-    if (workspace_dir / "pyproject.toml").exists() and (workspace_dir / "spectrial").exists():
+    """Clone or reset repository to the exact pinned 40-char commit inside an owned scratch dir."""
+    if workspace_dir.is_symlink():
+        raise RuntimeError(f"Refusing symlinked workspace_dir: {workspace_dir}")
+    ws_resolved = workspace_dir.resolve()
+    if (ws_resolved / "pyproject.toml").exists() and (ws_resolved / "spectrial").exists():
         raise RuntimeError(
             f"Refusing to run destructive git clean inside SpecTrial source directory: {workspace_dir}"
         )
-    repo_dir = workspace_dir / "click"
-    if repo_dir.resolve() == Path.cwd().resolve():
+    repo_dir = ws_resolved / "click"
+    if repo_dir.is_symlink():
+        raise RuntimeError(f"Refusing symlinked repo_dir: {repo_dir}")
+    cwd_resolved = Path.cwd().resolve()
+    if cwd_resolved == repo_dir or cwd_resolved.is_relative_to(repo_dir):
         raise RuntimeError(
-            f"Refusing to run destructive git clean on current working directory: {repo_dir}"
+            f"Refusing to run destructive git clean when cwd is inside repo_dir: {repo_dir}"
         )
-    if not (repo_dir / ".git").exists():
-        workspace_dir.mkdir(parents=True, exist_ok=True)
+
+    marker = repo_dir / ".git" / ".spectrial_scratch"
+    if not repo_dir.exists():
+        ws_resolved.mkdir(parents=True, exist_ok=True)
         subprocess.run(
             ["git", "clone", "--depth", "50", "--branch", tag, repo_url, str(repo_dir)],
             check=True,
+        )
+        marker.write_text("owned-by-spectrial\n", encoding="utf-8")
+    elif not marker.exists():
+        raise RuntimeError(
+            f"Refusing to run destructive git checkout/clean on unowned repository: {repo_dir}"
         )
 
     subprocess.run(["git", "-C", str(repo_dir), "checkout", "--force", expected_commit], check=True)
